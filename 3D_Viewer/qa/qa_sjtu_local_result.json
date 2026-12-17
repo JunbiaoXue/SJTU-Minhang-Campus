@@ -1,0 +1,448 @@
+{
+  "suite": "sjtu-local-http",
+  "startedAt": "2026-12-17T03:58:31.577Z",
+  "url": "http://127.0.0.1:56041/sjtu/index.html",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "browser": {
+    "executablePath": "~/Library/Caches/ms-playwright/chromium-1255/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing",
+    "version": "159.0.8154.6"
+  },
+  "steps": [
+    {
+      "name": "local HTTP version boots and reaches ready state",
+      "ok": true,
+      "detail": {
+        "ready": true,
+        "presetId": "p01"
+      }
+    },
+    {
+      "name": "GLB loaded over local HTTP only; stats match standalone (1,044,619 native → 617,065 rendered; 58 dup nodes removed)",
+      "ok": true,
+      "detail": {
+        "nativeTriangles": 1044619,
+        "removedDupNodes": 58,
+        "removedDupTriangles": 427552,
+        "renderedTriangles": 617065,
+        "treeTriangles": 124108,
+        "staticTriangles": 492957,
+        "treeMeshes": 6,
+        "meshTargets": 986,
+        "hiddenStudioFloor": true,
+        "materials": 69,
+        "nodes": 771,
+        "meshes": 764,
+        "images": 0
+      }
+    },
+    {
+      "name": "initial camera & FOV at p01",
+      "ok": true,
+      "detail": {
+        "pos": [
+          7.657,
+          28.309,
+          49.971000000000004
+        ],
+        "fov": 33.2
+      }
+    },
+    {
+      "name": "HTTP preset p01 (方寸全景 · 展台与校园) → active chip, camera at preset position/FOV",
+      "ok": true,
+      "detail": {
+        "active": "p01",
+        "presetId": "p01",
+        "posOk": true
+      }
+    },
+    {
+      "name": "HTTP preset p02 (东大门 · 紫气东来) → active chip, camera at preset position/FOV",
+      "ok": true,
+      "detail": {
+        "active": "p02",
+        "presetId": "p02",
+        "posOk": true
+      }
+    },
+    {
+      "name": "HTTP preset p03 (新图书馆 · 书山) → active chip, camera at preset position/FOV",
+      "ok": true,
+      "detail": {
+        "active": "p03",
+        "presetId": "p03",
+        "posOk": true
+      }
+    },
+    {
+      "name": "HTTP preset p04 (霍英东体育中心) → active chip, camera at preset position/FOV",
+      "ok": true,
+      "detail": {
+        "active": "p04",
+        "presetId": "p04",
+        "posOk": true
+      }
+    },
+    {
+      "name": "HTTP preset p05 (思源湖 · 迸发的力量) → active chip, camera at preset position/FOV",
+      "ok": true,
+      "detail": {
+        "active": "p05",
+        "presetId": "p05",
+        "posOk": true
+      }
+    },
+    {
+      "name": "HTTP preset p06 (包玉刚图书馆) → active chip, camera at preset position/FOV",
+      "ok": true,
+      "detail": {
+        "active": "p06",
+        "presetId": "p06",
+        "posOk": true
+      }
+    },
+    {
+      "name": "HTTP preset p07 (思源门 · 双拱) → active chip, camera at preset position/FOV",
+      "ok": true,
+      "detail": {
+        "active": "p07",
+        "presetId": "p07",
+        "posOk": true
+      }
+    },
+    {
+      "name": "HTTP preset p08 (南大门 · 凯旋门) → active chip, camera at preset position/FOV",
+      "ok": true,
+      "detail": {
+        "active": "p08",
+        "presetId": "p08",
+        "posOk": true
+      }
+    },
+    {
+      "name": "HTTP preset p09 (东区大草坪 · 致远湖) → active chip, camera at preset position/FOV",
+      "ok": true,
+      "detail": {
+        "active": "p09",
+        "presetId": "p09",
+        "posOk": true
+      }
+    },
+    {
+      "name": "keyboard R reset returns to p01",
+      "ok": true,
+      "detail": {
+        "presetId": "p01"
+      }
+    },
+    {
+      "name": "left-drag rotates around stable target; clears preset chip",
+      "ok": true,
+      "detail": {
+        "moved": 29.47312452810583
+      }
+    },
+    {
+      "name": "wheel up zooms in",
+      "ok": true,
+      "detail": {
+        "before": 56.41488505771152,
+        "after": 43.429426520326864
+      }
+    },
+    {
+      "name": "Shift + left-drag pans the target",
+      "ok": true,
+      "detail": {
+        "moved": 2.090034414864286
+      }
+    },
+    {
+      "name": "Space turns auto-rotate on and camera moves",
+      "ok": true,
+      "detail": {
+        "moved": 1.9712119726953041,
+        "fps": 44.64908608976177
+      }
+    },
+    {
+      "name": "Space again stops auto-rotate",
+      "ok": true
+    },
+    {
+      "name": "tree toggle hides the 6 merged tree meshes (−124,108 tris) and restores",
+      "ok": true,
+      "detail": {
+        "on": 617067,
+        "off": 492959
+      }
+    },
+    {
+      "name": "zero console errors",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "zero page errors",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "zero console warnings",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "zero failed requests",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "zero external requests; every asset came from the local HTTP server",
+      "ok": true,
+      "detail": {
+        "external": []
+      }
+    },
+    {
+      "name": "local asset set is lean: html, css, app, three, addons, presets.json, GLB",
+      "ok": true,
+      "detail": [
+        "/sjtu/index.html",
+        "/sjtu/styles.css",
+        "/sjtu/app.js",
+        "/sjtu/vendor/three/build/three.module.min.js",
+        "/sjtu/vendor/three/examples/jsm/controls/OrbitControls.js",
+        "/sjtu/vendor/three/examples/jsm/loaders/GLTFLoader.js",
+        "/sjtu/vendor/three/examples/jsm/utils/BufferGeometryUtils.js",
+        "/sjtu/presets.json",
+        "/models/SJTU_Minhang_Campus_Diorama.glb"
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "id": "p01",
+      "label": "方寸全景 · 展台与校园",
+      "active": true,
+      "position": [
+        7.657,
+        28.309,
+        49.971000000000004
+      ],
+      "target": [
+        -5.407144897192923,
+        0.17600000649690628,
+        2.8488005018281513
+      ],
+      "fov": 33.2,
+      "render": {
+        "calls": 993,
+        "triangles": 617067
+      },
+      "posFovOk": true
+    },
+    {
+      "id": "p02",
+      "label": "东大门 · 紫气东来",
+      "active": true,
+      "position": [
+        14.532,
+        2.3019999999999996,
+        0.08800000000000108
+      ],
+      "target": [
+        11.221981343936248,
+        0.580711746045754,
+        -0.5492595988684004
+      ],
+      "fov": 25.29,
+      "render": {
+        "calls": 165,
+        "triangles": 207735
+      },
+      "posFovOk": true
+    },
+    {
+      "id": "p03",
+      "label": "新图书馆 · 书山",
+      "active": true,
+      "position": [
+        0.6739999999999995,
+        4.339,
+        3.783999999999999
+      ],
+      "target": [
+        0.27444129398315376,
+        1.2122646543304274,
+        -1.1294412574807566
+      ],
+      "fov": 31.03,
+      "render": {
+        "calls": 190,
+        "triangles": 152921
+      },
+      "posFovOk": true
+    },
+    {
+      "id": "p04",
+      "label": "霍英东体育中心",
+      "active": true,
+      "position": [
+        -10.474,
+        3.0650000000000004,
+        -2.3089999999999993
+      ],
+      "target": [
+        -10.714508872603144,
+        0.792824071986098,
+        -5.8723288230413
+      ],
+      "fov": 26.81,
+      "render": {
+        "calls": 81,
+        "triangles": 159286
+      },
+      "posFovOk": true
+    },
+    {
+      "id": "p05",
+      "label": "思源湖 · 迸发的力量",
+      "active": true,
+      "position": [
+        -7.812,
+        1.0430000000000008,
+        4.309000000000001
+      ],
+      "target": [
+        -8.24392251241432,
+        0.43613404434235165,
+        1.5306609098474757
+      ],
+      "fov": 27.42,
+      "render": {
+        "calls": 324,
+        "triangles": 216132
+      },
+      "posFovOk": true
+    },
+    {
+      "id": "p06",
+      "label": "包玉刚图书馆",
+      "active": true,
+      "position": [
+        -6.37,
+        1.84,
+        2.403
+      ],
+      "target": [
+        -7.627925275344292,
+        0.6445050901727956,
+        0.6679949165251324
+      ],
+      "fov": 24.32,
+      "render": {
+        "calls": 125,
+        "triangles": 146760
+      },
+      "posFovOk": true
+    },
+    {
+      "id": "p07",
+      "label": "思源门 · 双拱",
+      "active": true,
+      "position": [
+        -8.023,
+        0.9850000000000001,
+        6.928000000000001
+      ],
+      "target": [
+        -8.16,
+        0.57,
+        4.661
+      ],
+      "fov": 29.98,
+      "render": {
+        "calls": 447,
+        "triangles": 241691
+      },
+      "posFovOk": true
+    },
+    {
+      "id": "p08",
+      "label": "南大门 · 凯旋门",
+      "active": true,
+      "position": [
+        8.416000000000002,
+        2.874,
+        7.848999999999999
+      ],
+      "target": [
+        7.170014871207635,
+        0.7760000228881835,
+        4.814130037236105
+      ],
+      "fov": 26.55,
+      "render": {
+        "calls": 97,
+        "triangles": 174785
+      },
+      "posFovOk": true
+    },
+    {
+      "id": "p09",
+      "label": "东区大草坪 · 致远湖",
+      "active": true,
+      "position": [
+        5.735,
+        4.826,
+        3.578999999999999
+      ],
+      "target": [
+        6.6603584512186,
+        0.17919999361038208,
+        0.29872933886941677
+      ],
+      "fov": 34.22,
+      "render": {
+        "calls": 68,
+        "triangles": 141769
+      },
+      "posFovOk": true
+    }
+  ],
+  "consoleErrors": [],
+  "consoleWarnings": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "externalRequests": [],
+  "requests": [
+    "/sjtu/index.html",
+    "/sjtu/styles.css",
+    "/sjtu/app.js",
+    "/sjtu/vendor/three/build/three.module.min.js",
+    "/sjtu/vendor/three/examples/jsm/controls/OrbitControls.js",
+    "/sjtu/vendor/three/examples/jsm/loaders/GLTFLoader.js",
+    "/sjtu/vendor/three/examples/jsm/utils/BufferGeometryUtils.js",
+    "/sjtu/presets.json",
+    "/models/SJTU_Minhang_Campus_Diorama.glb"
+  ],
+  "screenshots": {
+    "qa_sjtu_local_panorama": "qa/qa_sjtu_local_panorama.png"
+  },
+  "passed": true,
+  "initialLoadMs": 4646,
+  "finishedAt": "2026-12-17T03:58:58.557Z",
+  "failedSteps": [],
+  "summary": {
+    "steps": 25,
+    "passedSteps": 25,
+    "failedSteps": 0,
+    "consoleErrors": 0,
+    "pageErrors": 0,
+    "consoleWarnings": 0
+  }
+}

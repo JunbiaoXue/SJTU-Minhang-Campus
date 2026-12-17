@@ -1,0 +1,2494 @@
+{
+  "schema": "sjtu-minhang-diorama-3d-viewer-qa/1",
+  "generated_at": "2026-12-17T04:03:03+00:00",
+  "viewer": {
+    "name": "方寸交大 · A CAMPUS IN MINIATURE",
+    "three": "0.170.0",
+    "standalone_html_bytes": 39297303,
+    "standalone_html_sha256": "ece505c2be7701b3bdaba9c73b9adf40954d68214ca4921f7b2b4a5f7c8226f4"
+  },
+  "environment": {
+    "host_platform": "macOS-27.3-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "python": "3.14.7",
+    "playwright_core": "1.66.0",
+    "chromium": "159.0.8154.6",
+    "headless": true,
+    "launch_args": [
+      "--use-angle=metal",
+      "--enable-webgl",
+      "--ignore-gpu-blocklist",
+      "--disable-gpu-sandbox"
+    ],
+    "viewport": "1440×900 @ DPR 1"
+  },
+  "summary": {
+    "standalone_file": {
+      "passed": true,
+      "steps": 43,
+      "passedSteps": 43,
+      "failedSteps": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "consoleWarnings": 0,
+      "requests": [
+        "file://SDU_Campuses/SJTU_Minhang_Campus_3D_Viewer.html"
+      ],
+      "initialLoadMs": 4714
+    },
+    "local_http": {
+      "passed": true,
+      "steps": 25,
+      "passedSteps": 25,
+      "failedSteps": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "consoleWarnings": 0,
+      "externalRequests": 0,
+      "initialLoadMs": 4646
+    },
+    "preset_alignment": {
+      "sjtu": {
+        "count": 9,
+        "aligned": 9,
+        "camera_position_and_fov_match_presets_json": true,
+        "orbit_target_on_original_ray": true,
+        "all_active_chip_ok": true
+      }
+    },
+    "images": {
+      "count": 17,
+      "all_non_black_passed": true,
+      "main": {
+        "qa_sjtu_panorama.png": {
+          "mean_luma": 50.43,
+          "center_std": 85.43,
+          "center_colors": 1052,
+          "verdict": true
+        },
+        "qa_sjtu_eastgate.png": {
+          "mean_luma": 128.63,
+          "center_std": 62.96,
+          "center_colors": 1896,
+          "verdict": true
+        },
+        "qa_sjtu_library.png": {
+          "mean_luma": 147.47,
+          "center_std": 43.74,
+          "center_colors": 1752,
+          "verdict": true
+        },
+        "qa_sjtu_lake.png": {
+          "mean_luma": 125.37,
+          "center_std": 48.58,
+          "center_colors": 1776,
+          "verdict": true
+        }
+      }
+    },
+    "sdu_untouched": true,
+    "overall_passed": true
+  },
+  "glb_read_stats": {
+    "file": "3D_Viewer/models/SJTU_Minhang_Campus_Diorama.glb",
+    "bytes": 28937560,
+    "sha256": "c976360d788dc118cf3d2fe7f6174ab426e67b33393e368e912baf4393238fc0",
+    "generator": "Khronos glTF Blender I/O v5.2.39",
+    "nodes": 771,
+    "gltf_meshes": 764,
+    "materials": 69,
+    "images": 0,
+    "animations": 0,
+    "extensionsUsed": [
+      "KHR_materials_clearcoat"
+    ],
+    "gn_instance_nodes": 58,
+    "native_triangles_including_gn_instances": 1044619,
+    "duplicate_gn_instance_nodes_removed": 58,
+    "duplicate_triangles_removed": 427552,
+    "duplicate_removed_pct": 40.93,
+    "rendered_triangles_after_dedupe_computed": 617065,
+    "rendered_triangles_actual_frame": 617067,
+    "rendered_calls": 993,
+    "tree_meshes": 6,
+    "tree_triangles": 124108,
+    "static_triangles": 492957,
+    "tree_mesh_names": [
+      "树冠_嫩叶绿",
+      "树冠_樱花粉",
+      "树冠_深林绿",
+      "树冠_银杏金",
+      "树冠_鼠尾草绿",
+      "树干_全部乔木"
+    ],
+    "hidden_studio_floor_node": "摄影棚_无缝地面",
+    "notes": "58 个 GN Instance 子节点均与其父 mesh 世界包围盒/三角面数一致，系完全重复；读取器中移除后零视觉变化。树木已是 6 个合并网格（无共享几何可再实例化）。"
+  },
+  "preset_alignment": {
+    "campuses": {
+      "sjtu": [
+        {
+          "id": "p01",
+          "label": "方寸全景 · 展台与校园",
+          "source_camera": "SJTU tour s01_panorama",
+          "screenshot": "qa/presets/sjtu_p01.png",
+          "camera": {
+            "position": [
+              7.657,
+              28.309,
+              49.971000000000004
+            ],
+            "target": [
+              -5.407144897192923,
+              0.17600000649690628,
+              2.8488005018281513
+            ],
+            "fov": 33.2
+          },
+          "preset": {
+            "position": [
+              7.657,
+              28.309,
+              49.971
+            ],
+            "target": [
+              -5.396,
+              0.2,
+              2.889
+            ],
+            "fov": 33.2
+          },
+          "checks": {
+            "positionMatches": true,
+            "fovMatches": true,
+            "targetOnOriginalRay": true,
+            "targetDist": 56.41488505771154,
+            "rawDist": 56.366758058274016
+          },
+          "active_chip": true,
+          "rendered_calls": 993,
+          "rendered_triangles": 617067,
+          "landmark_alignment": "aligned",
+          "visual_review_note": "方寸全景：整座胡桃木台座、象牙卡纸题面与黄铜包边、校园模型、标题题签、图例与地标索引完整入画；主体位于观景台右侧，主视觉完整。"
+        },
+        {
+          "id": "p02",
+          "label": "东大门 · 紫气东来",
+          "source_camera": "SJTU tour s02_eastgate",
+          "screenshot": "qa/presets/sjtu_p02.png",
+          "camera": {
+            "position": [
+              14.532,
+              2.3019999999999996,
+              0.08800000000000108
+            ],
+            "target": [
+              11.221981343936248,
+              0.580711746045754,
+              -0.5492595988684004
+            ],
+            "fov": 25.29
+          },
+          "preset": {
+            "position": [
+              14.532,
+              2.302,
+              0.088
+            ],
+            "target": [
+              11.161,
+              0.549,
+              -0.561
+            ],
+            "fov": 25.29
+          },
+          "checks": {
+            "positionMatches": true,
+            "fovMatches": true,
+            "targetOnOriginalRay": true,
+            "targetDist": 3.784858855101582,
+            "rawDist": 3.8545883048647367
+          },
+          "active_chip": true,
+          "rendered_calls": 165,
+          "rendered_triangles": 207735,
+          "landmark_alignment": "aligned",
+          "visual_review_note": "东大门居中：重檐青瓦、金色脊饰与檐口线、朱红墙身、石狮与 01 珐琅编号牌清晰，周边校园作背景。"
+        },
+        {
+          "id": "p03",
+          "label": "新图书馆 · 书山",
+          "source_camera": "SJTU tour s03_library",
+          "screenshot": "qa/presets/sjtu_p03.png",
+          "camera": {
+            "position": [
+              0.6739999999999995,
+              4.339,
+              3.783999999999999
+            ],
+            "target": [
+              0.27444129398315376,
+              1.2122646543304274,
+              -1.1294412574807566
+            ],
+            "fov": 31.03
+          },
+          "preset": {
+            "position": [
+              0.674,
+              4.339,
+              3.784
+            ],
+            "target": [
+              0.25,
+              1.021,
+              -1.43
+            ],
+            "fov": 31.03
+          },
+          "checks": {
+            "positionMatches": true,
+            "fovMatches": true,
+            "targetOnOriginalRay": true,
+            "targetDist": 5.837638741145888,
+            "rawDist": 6.194731309750246
+          },
+          "active_chip": true,
+          "rendered_calls": 190,
+          "rendered_triangles": 152921,
+          "landmark_alignment": "aligned",
+          "visual_review_note": "新图书馆居中：白色退台「书山」、红色竖鳍、玻璃中庭塔、入口雨棚与 02 编号牌清晰。"
+        },
+        {
+          "id": "p04",
+          "label": "霍英东体育中心",
+          "source_camera": "SJTU tour s04_sports",
+          "screenshot": "qa/presets/sjtu_p04.png",
+          "camera": {
+            "position": [
+              -10.474,
+              3.0650000000000004,
+              -2.3089999999999993
+            ],
+            "target": [
+              -10.714508872603144,
+              0.792824071986098,
+              -5.8723288230413
+            ],
+            "fov": 26.81
+          },
+          "preset": {
+            "position": [
+              -10.474,
+              3.065,
+              -2.309
+            ],
+            "target": [
+              -10.74,
+              0.552,
+              -6.25
+            ],
+            "fov": 26.81
+          },
+          "checks": {
+            "positionMatches": true,
+            "fovMatches": true,
+            "targetOnOriginalRay": true,
+            "targetDist": 4.23295880759116,
+            "rawDist": 4.681602930621092
+          },
+          "active_chip": true,
+          "rendered_calls": 81,
+          "rendered_triangles": 159286,
+          "landmark_alignment": "aligned",
+          "visual_review_note": "霍英东体育中心居中：白色充气膜穹顶、放射膜缝、环形檐口、入口雨棚与 06 编号牌突出。"
+        },
+        {
+          "id": "p05",
+          "label": "思源湖 · 迸发的力量",
+          "source_camera": "SJTU tour s06_lake",
+          "screenshot": "qa/presets/sjtu_p05.png",
+          "camera": {
+            "position": [
+              -7.812,
+              1.0430000000000008,
+              4.309000000000001
+            ],
+            "target": [
+              -8.24392251241432,
+              0.43613404434235165,
+              1.5306609098474757
+            ],
+            "fov": 27.42
+          },
+          "preset": {
+            "position": [
+              -7.812,
+              1.043,
+              4.309
+            ],
+            "target": [
+              -8.249,
+              0.429,
+              1.498
+            ],
+            "fov": 27.42
+          },
+          "checks": {
+            "positionMatches": true,
+            "fovMatches": true,
+            "targetOnOriginalRay": true,
+            "targetDist": 2.876458142357739,
+            "rawDist": 2.9102724958326496
+          },
+          "active_chip": true,
+          "rendered_calls": 324,
+          "rendered_triangles": 216132,
+          "landmark_alignment": "aligned",
+          "visual_review_note": "思源湖居中：湖心白色风帆雕塑《迸发的力量》、04 编号牌、『思源湖』水名与北岸包玉刚图书馆同框。"
+        },
+        {
+          "id": "p06",
+          "label": "包玉刚图书馆",
+          "source_camera": "SJTU tour s07_bao",
+          "screenshot": "qa/presets/sjtu_p06.png",
+          "camera": {
+            "position": [
+              -6.37,
+              1.84,
+              2.403
+            ],
+            "target": [
+              -7.627925275344292,
+              0.6445050901727956,
+              0.6679949165251324
+            ],
+            "fov": 24.32
+          },
+          "preset": {
+            "position": [
+              -6.37,
+              1.84,
+              2.403
+            ],
+            "target": [
+              -7.72,
+              0.557,
+              0.541
+            ],
+            "fov": 24.32
+          },
+          "checks": {
+            "positionMatches": true,
+            "fovMatches": true,
+            "targetOnOriginalRay": true,
+            "targetDist": 2.4539410582685965,
+            "rawDist": 2.633558998769536
+          },
+          "active_chip": true,
+          "rendered_calls": 125,
+          "rendered_triangles": 146760,
+          "landmark_alignment": "aligned",
+          "visual_review_note": "包玉刚图书馆居中：红砖退台立面、象牙露台边线、玻璃楼梯间与 03 编号牌清晰。"
+        },
+        {
+          "id": "p07",
+          "label": "思源门 · 双拱",
+          "source_camera": "SJTU tour s08_siyuan_gate",
+          "screenshot": "qa/presets/sjtu_p07.png",
+          "camera": {
+            "position": [
+              -8.023,
+              0.9850000000000001,
+              6.928000000000001
+            ],
+            "target": [
+              -8.16,
+              0.57,
+              4.661
+            ],
+            "fov": 29.98
+          },
+          "preset": {
+            "position": [
+              -8.023,
+              0.985,
+              6.928
+            ],
+            "target": [
+              -8.16,
+              0.57,
+              4.661
+            ],
+            "fov": 29.98
+          },
+          "checks": {
+            "positionMatches": true,
+            "fovMatches": true,
+            "targetOnOriginalRay": true,
+            "targetDist": 2.3087405657630753,
+            "rawDist": 2.3087405657630744
+          },
+          "active_chip": true,
+          "rendered_calls": 447,
+          "rendered_triangles": 241691,
+          "landmark_alignment": "aligned",
+          "visual_review_note": "思源门居中：双道白色弧拱、斜拉索、拱顶 SJTU 徽章与『思源门』校名碑同框。"
+        },
+        {
+          "id": "p08",
+          "label": "南大门 · 凯旋门",
+          "source_camera": "SJTU tour s09_south_gate",
+          "screenshot": "qa/presets/sjtu_p08.png",
+          "camera": {
+            "position": [
+              8.416000000000002,
+              2.874,
+              7.848999999999999
+            ],
+            "target": [
+              7.170014871207635,
+              0.7760000228881835,
+              4.814130037236105
+            ],
+            "fov": 26.55
+          },
+          "preset": {
+            "position": [
+              8.416,
+              2.874,
+              7.849
+            ],
+            "target": [
+              6.977,
+              0.451,
+              4.344
+            ],
+            "fov": 26.55
+          },
+          "checks": {
+            "positionMatches": true,
+            "fovMatches": true,
+            "targetOnOriginalRay": true,
+            "targetDist": 3.8941646775681473,
+            "rawDist": 4.497407586599196
+          },
+          "active_chip": true,
+          "rendered_calls": 97,
+          "rendered_triangles": 174785,
+          "landmark_alignment": "aligned",
+          "visual_review_note": "南大门·凯旋门居中：石构拱门、拱券线脚、『凯旋门』牌匾与两侧柱廊可见。"
+        },
+        {
+          "id": "p09",
+          "label": "东区大草坪 · 致远湖",
+          "source_camera": "SJTU tour s10_commons",
+          "screenshot": "qa/presets/sjtu_p09.png",
+          "camera": {
+            "position": [
+              5.735,
+              4.826,
+              3.578999999999999
+            ],
+            "target": [
+              6.6603584512186,
+              0.17919999361038208,
+              0.29872933886941677
+            ],
+            "fov": 34.22
+          },
+          "preset": {
+            "position": [
+              5.735,
+              4.826,
+              3.579
+            ],
+            "target": [
+              6.66,
+              0.181,
+              0.3
+            ],
+            "fov": 34.22
+          },
+          "checks": {
+            "positionMatches": true,
+            "fovMatches": true,
+            "targetOnOriginalRay": true,
+            "targetDist": 5.762743632411414,
+            "rawDist": 5.760511348830067
+          },
+          "active_chip": true,
+          "rendered_calls": 68,
+          "rendered_triangles": 141769,
+          "landmark_alignment": "aligned",
+          "visual_review_note": "东区大草坪与致远湖：高处俯瞰湖面、栈道、环湖树阵与『致远湖』水名。"
+        }
+      ]
+    },
+    "reviewed_screenshots": "qa/presets/sjtu_pXX.png (1440×900)",
+    "summary": {
+      "sjtu": {
+        "count": 9,
+        "aligned": 9,
+        "camera_position_and_fov_match_presets_json": true,
+        "orbit_target_on_original_ray": true,
+        "all_active_chip_ok": true
+      }
+    }
+  },
+  "image_metrics": {
+    "qa_sjtu_panorama.png": {
+      "file": "qa_sjtu_panorama.png",
+      "width": 1440,
+      "height": 900,
+      "mean_luma_0_255": 50.43,
+      "dark_pixel_fraction_luma_lt_10": 0.0336,
+      "center_box_xyxy": [
+        432,
+        117,
+        1418,
+        832
+      ],
+      "center_mean_luma": 76.45,
+      "center_luma_stddev": 85.43,
+      "center_rgb_means": [
+        83.18,
+        75.02,
+        66.35
+      ],
+      "center_chroma_mean_range": 16.83,
+      "center_unique_quantized_colors": 1052,
+      "description": "方寸全景主视觉（standalone file://，1440×900，完整 UI）",
+      "non_black_verdict": true
+    },
+    "qa_sjtu_eastgate.png": {
+      "file": "qa_sjtu_eastgate.png",
+      "width": 1440,
+      "height": 900,
+      "mean_luma_0_255": 128.63,
+      "dark_pixel_fraction_luma_lt_10": 0.0002,
+      "center_box_xyxy": [
+        432,
+        117,
+        1418,
+        832
+      ],
+      "center_mean_luma": 158.61,
+      "center_luma_stddev": 62.96,
+      "center_rgb_means": [
+        165.49,
+        158.92,
+        139.32
+      ],
+      "center_chroma_mean_range": 26.17,
+      "center_unique_quantized_colors": 1896,
+      "description": "东大门 · 紫气东来（preset p02）",
+      "non_black_verdict": true
+    },
+    "qa_sjtu_library.png": {
+      "file": "qa_sjtu_library.png",
+      "width": 1440,
+      "height": 900,
+      "mean_luma_0_255": 147.47,
+      "dark_pixel_fraction_luma_lt_10": 0.008,
+      "center_box_xyxy": [
+        432,
+        117,
+        1418,
+        832
+      ],
+      "center_mean_luma": 188.04,
+      "center_luma_stddev": 43.74,
+      "center_rgb_means": [
+        196.32,
+        188.83,
+        162.48
+      ],
+      "center_chroma_mean_range": 33.84,
+      "center_unique_quantized_colors": 1752,
+      "description": "新图书馆 · 书山（preset p03）",
+      "non_black_verdict": true
+    },
+    "qa_sjtu_lake.png": {
+      "file": "qa_sjtu_lake.png",
+      "width": 1440,
+      "height": 900,
+      "mean_luma_0_255": 125.37,
+      "dark_pixel_fraction_luma_lt_10": 0.015,
+      "center_box_xyxy": [
+        432,
+        117,
+        1418,
+        832
+      ],
+      "center_mean_luma": 163.14,
+      "center_luma_stddev": 48.58,
+      "center_rgb_means": [
+        191.63,
+        155.12,
+        129.91
+      ],
+      "center_chroma_mean_range": 61.72,
+      "center_unique_quantized_colors": 1776,
+      "description": "思源湖 · 迸发的力量（preset p05）",
+      "non_black_verdict": true
+    },
+    "qa_sjtu_trees_off.png": {
+      "file": "qa_sjtu_trees_off.png",
+      "width": 1440,
+      "height": 900,
+      "mean_luma_0_255": 50.82,
+      "dark_pixel_fraction_luma_lt_10": 0.0336,
+      "center_box_xyxy": [
+        432,
+        117,
+        1418,
+        832
+      ],
+      "center_mean_luma": 77.21,
+      "center_luma_stddev": 86.12,
+      "center_rgb_means": [
+        83.99,
+        75.74,
+        67.16
+      ],
+      "center_chroma_mean_range": 16.83,
+      "center_unique_quantized_colors": 972,
+      "description": "关闭「树木」后的方寸全景（少画 124,108 三角面）",
+      "non_black_verdict": true
+    },
+    "qa_sjtu_perf_panel.png": {
+      "file": "qa_sjtu_perf_panel.png",
+      "width": 1440,
+      "height": 900,
+      "mean_luma_0_255": 50.03,
+      "dark_pixel_fraction_luma_lt_10": 0.0342,
+      "center_box_xyxy": [
+        432,
+        117,
+        1418,
+        832
+      ],
+      "center_mean_luma": 75.46,
+      "center_luma_stddev": 84.48,
+      "center_rgb_means": [
+        82.22,
+        74.03,
+        65.22
+      ],
+      "center_chroma_mean_range": 17.0,
+      "center_unique_quantized_colors": 1082,
+      "description": "性能浮层（帧率、绘制调用、三角面、像素比、GPU）",
+      "non_black_verdict": true
+    },
+    "qa_sjtu_help.png": {
+      "file": "qa_sjtu_help.png",
+      "width": 1440,
+      "height": 900,
+      "mean_luma_0_255": 15.08,
+      "dark_pixel_fraction_luma_lt_10": 0.5408,
+      "center_box_xyxy": [
+        432,
+        117,
+        1418,
+        832
+      ],
+      "center_mean_luma": 19.72,
+      "center_luma_stddev": 19.98,
+      "center_rgb_means": [
+        22.58,
+        19.12,
+        16.25
+      ],
+      "center_chroma_mean_range": 6.33,
+      "center_unique_quantized_colors": 140,
+      "description": "帮助对话框（操作、快捷键、非测绘声明）",
+      "non_black_verdict": true
+    },
+    "qa_sjtu_local_panorama.png": {
+      "file": "qa_sjtu_local_panorama.png",
+      "width": 1440,
+      "height": 900,
+      "mean_luma_0_255": 50.43,
+      "dark_pixel_fraction_luma_lt_10": 0.0336,
+      "center_box_xyxy": [
+        432,
+        117,
+        1418,
+        832
+      ],
+      "center_mean_luma": 76.45,
+      "center_luma_stddev": 85.43,
+      "center_rgb_means": [
+        83.18,
+        75.02,
+        66.35
+      ],
+      "center_chroma_mean_range": 16.83,
+      "center_unique_quantized_colors": 1052,
+      "description": "本地 HTTP 版（sjtu/index.html）主视觉",
+      "non_black_verdict": true
+    },
+    "qa/presets/sjtu_p01.png": {
+      "file": "sjtu_p01.png",
+      "width": 1440,
+      "height": 900,
+      "mean_luma_0_255": 50.43,
+      "dark_pixel_fraction_luma_lt_10": 0.0336,
+      "center_box_xyxy": [
+        432,
+        117,
+        1418,
+        832
+      ],
+      "center_mean_luma": 76.45,
+      "center_luma_stddev": 85.43,
+      "center_rgb_means": [
+        83.18,
+        75.02,
+        66.35
+      ],
+      "center_chroma_mean_range": 16.83,
+      "center_unique_quantized_colors": 1052,
+      "description": "sjtu · p01 · 方寸全景 · 展台与校园",
+      "non_black_verdict": true
+    },
+    "qa/presets/sjtu_p02.png": {
+      "file": "sjtu_p02.png",
+      "width": 1440,
+      "height": 900,
+      "mean_luma_0_255": 128.63,
+      "dark_pixel_fraction_luma_lt_10": 0.0002,
+      "center_box_xyxy": [
+        432,
+        117,
+        1418,
+        832
+      ],
+      "center_mean_luma": 158.61,
+      "center_luma_stddev": 62.96,
+      "center_rgb_means": [
+        165.49,
+        158.92,
+        139.32
+      ],
+      "center_chroma_mean_range": 26.17,
+      "center_unique_quantized_colors": 1896,
+      "description": "sjtu · p02 · 东大门 · 紫气东来",
+      "non_black_verdict": true
+    },
+    "qa/presets/sjtu_p03.png": {
+      "file": "sjtu_p03.png",
+      "width": 1440,
+      "height": 900,
+      "mean_luma_0_255": 147.47,
+      "dark_pixel_fraction_luma_lt_10": 0.008,
+      "center_box_xyxy": [
+        432,
+        117,
+        1418,
+        832
+      ],
+      "center_mean_luma": 188.04,
+      "center_luma_stddev": 43.74,
+      "center_rgb_means": [
+        196.32,
+        188.83,
+        162.48
+      ],
+      "center_chroma_mean_range": 33.84,
+      "center_unique_quantized_colors": 1752,
+      "description": "sjtu · p03 · 新图书馆 · 书山",
+      "non_black_verdict": true
+    },
+    "qa/presets/sjtu_p04.png": {
+      "file": "sjtu_p04.png",
+      "width": 1440,
+      "height": 900,
+      "mean_luma_0_255": 162.23,
+      "dark_pixel_fraction_luma_lt_10": 0.0166,
+      "center_box_xyxy": [
+        432,
+        117,
+        1418,
+        832
+      ],
+      "center_mean_luma": 213.46,
+      "center_luma_stddev": 31.29,
+      "center_rgb_means": [
+        222.47,
+        212.69,
+        194.53
+      ],
+      "center_chroma_mean_range": 27.93,
+      "center_unique_quantized_colors": 887,
+      "description": "sjtu · p04 · 霍英东体育中心",
+      "non_black_verdict": true
+    },
+    "qa/presets/sjtu_p05.png": {
+      "file": "sjtu_p05.png",
+      "width": 1440,
+      "height": 900,
+      "mean_luma_0_255": 125.37,
+      "dark_pixel_fraction_luma_lt_10": 0.015,
+      "center_box_xyxy": [
+        432,
+        117,
+        1418,
+        832
+      ],
+      "center_mean_luma": 163.14,
+      "center_luma_stddev": 48.58,
+      "center_rgb_means": [
+        191.63,
+        155.12,
+        129.91
+      ],
+      "center_chroma_mean_range": 61.72,
+      "center_unique_quantized_colors": 1776,
+      "description": "sjtu · p05 · 思源湖 · 迸发的力量",
+      "non_black_verdict": true
+    },
+    "qa/presets/sjtu_p06.png": {
+      "file": "sjtu_p06.png",
+      "width": 1440,
+      "height": 900,
+      "mean_luma_0_255": 130.79,
+      "dark_pixel_fraction_luma_lt_10": 0.0,
+      "center_box_xyxy": [
+        432,
+        117,
+        1418,
+        832
+      ],
+      "center_mean_luma": 159.36,
+      "center_luma_stddev": 52.62,
+      "center_rgb_means": [
+        190.54,
+        150.69,
+        122.62
+      ],
+      "center_chroma_mean_range": 67.92,
+      "center_unique_quantized_colors": 1692,
+      "description": "sjtu · p06 · 包玉刚图书馆",
+      "non_black_verdict": true
+    },
+    "qa/presets/sjtu_p07.png": {
+      "file": "sjtu_p07.png",
+      "width": 1440,
+      "height": 900,
+      "mean_luma_0_255": 126.69,
+      "dark_pixel_fraction_luma_lt_10": 0.0186,
+      "center_box_xyxy": [
+        432,
+        117,
+        1418,
+        832
+      ],
+      "center_mean_luma": 164.5,
+      "center_luma_stddev": 55.82,
+      "center_rgb_means": [
+        192.32,
+        157.47,
+        127.9
+      ],
+      "center_chroma_mean_range": 64.42,
+      "center_unique_quantized_colors": 2057,
+      "description": "sjtu · p07 · 思源门 · 双拱",
+      "non_black_verdict": true
+    },
+    "qa/presets/sjtu_p08.png": {
+      "file": "sjtu_p08.png",
+      "width": 1440,
+      "height": 900,
+      "mean_luma_0_255": 150.67,
+      "dark_pixel_fraction_luma_lt_10": 0.0,
+      "center_box_xyxy": [
+        432,
+        117,
+        1418,
+        832
+      ],
+      "center_mean_luma": 186.79,
+      "center_luma_stddev": 35.69,
+      "center_rgb_means": [
+        205.48,
+        183.56,
+        154.5
+      ],
+      "center_chroma_mean_range": 50.98,
+      "center_unique_quantized_colors": 1421,
+      "description": "sjtu · p08 · 南大门 · 凯旋门",
+      "non_black_verdict": true
+    },
+    "qa/presets/sjtu_p09.png": {
+      "file": "sjtu_p09.png",
+      "width": 1440,
+      "height": 900,
+      "mean_luma_0_255": 153.94,
+      "dark_pixel_fraction_luma_lt_10": 0.0,
+      "center_box_xyxy": [
+        432,
+        117,
+        1418,
+        832
+      ],
+      "center_mean_luma": 197.89,
+      "center_luma_stddev": 26.45,
+      "center_rgb_means": [
+        193.09,
+        204.87,
+        175.22
+      ],
+      "center_chroma_mean_range": 29.65,
+      "center_unique_quantized_colors": 940,
+      "description": "sjtu · p09 · 东区大草坪 · 致远湖",
+      "non_black_verdict": true
+    }
+  },
+  "build": {
+    "generated_at": "2026-12-17T03:53:01+00:00",
+    "file": "SDU_Campuses/SJTU_Minhang_Campus_3D_Viewer.html",
+    "bytes": 39297303,
+    "sha256": "ece505c2be7701b3bdaba9c73b9adf40954d68214ca4921f7b2b4a5f7c8226f4",
+    "parts": {
+      "bundle_bytes": 652183,
+      "styles_bytes": 45769,
+      "sjtu_glb_bytes": 28937560,
+      "sjtu_glb_sha256": "c976360d788dc118cf3d2fe7f6174ab426e67b33393e368e912baf4393238fc0",
+      "presets_sha256": "9088d0ff5d74ff449262ee0a488179801f4cc92d24e6467d298be9bd078853bc"
+    },
+    "app_sha256": "1399028a4c503fd1517903b2fcb60e4a778cd847976b4b92cfd834cfcce92728",
+    "styles_sha256": "b77cfabbb17cea51ee12688a09ebb46d9b1ec98345d7d648e3ec0096a3885947",
+    "index_sha256": "cc0c28917973c67f4a0d3ba11bc4c8320920df5180ab9ae308e663bb9430da6f"
+  },
+  "integrity": {
+    "sdu_files": {
+      "SDU_Campus_3D_Viewer.html": {
+        "sha256": "eb6b9665eb842d6556af2f1018ac48c06a6e74c5b80e5044e5fef258b16e599c",
+        "current": "eb6b9665eb842d6556af2f1018ac48c06a6e74c5b80e5044e5fef258b16e599c",
+        "untouched": true
+      },
+      "打开3D校园查看器.command": {
+        "sha256": "dad6bc6ca7d1961fb2c4e4d2020b60697eaff3001bcc4f180214d6f586032233",
+        "current": "dad6bc6ca7d1961fb2c4e4d2020b60697eaff3001bcc4f180214d6f586032233",
+        "untouched": true
+      },
+      "3D_Viewer/index.html": {
+        "sha256": "c3439ef010faff680be8274c5d5486bdcb0d8227ff152ba949346901e80b22ef",
+        "current": "c3439ef010faff680be8274c5d5486bdcb0d8227ff152ba949346901e80b22ef",
+        "untouched": true
+      },
+      "3D_Viewer/app.js": {
+        "sha256": "d5f8428d15381cff5745f74e61803892e0c4dab4581e7edb4f6492da9831a2bc",
+        "current": "d5f8428d15381cff5745f74e61803892e0c4dab4581e7edb4f6492da9831a2bc",
+        "untouched": true
+      },
+      "3D_Viewer/styles.css": {
+        "sha256": "533563a17eca8c8728edaa516f133208eff6c103820ec4b3568a4f0cd1f280c7",
+        "current": "533563a17eca8c8728edaa516f133208eff6c103820ec4b3568a4f0cd1f280c7",
+        "untouched": true
+      },
+      "3D_Viewer/README.md": {
+        "sha256": "6d067275f6aad4a21db51fbc6d89ceb7ec28a555292bebab58f98b858035cfb1",
+        "current": "6d067275f6aad4a21db51fbc6d89ceb7ec28a555292bebab58f98b858035cfb1",
+        "untouched": true
+      },
+      "3D_Viewer/qa/qa_report.json": {
+        "sha256": "c7e73860c5e803f98b344f4eed29cb272c7f5940d76737c18c58eb7144e764c3",
+        "current": "c7e73860c5e803f98b344f4eed29cb272c7f5940d76737c18c58eb7144e764c3",
+        "untouched": true
+      },
+      "3D_Viewer/models/Shandong_University_Qingdao_Campus.glb": {
+        "sha256": "5a48102aa1603edb6b5215baa7f0b2e1cd3d061e7a692f2417b4758b69eab1c5",
+        "current": "5a48102aa1603edb6b5215baa7f0b2e1cd3d061e7a692f2417b4758b69eab1c5",
+        "untouched": true
+      },
+      "3D_Viewer/models/Shandong_University_Jinan_Center_Campus.glb": {
+        "sha256": "483d2cf99d2c13c3d93d376ec0ad676ef64ba82e7a78711622b8845dc18ff1e5",
+        "current": "483d2cf99d2c13c3d93d376ec0ad676ef64ba82e7a78711622b8845dc18ff1e5",
+        "untouched": true
+      },
+      "3D_Viewer/presets.json": {
+        "sha256": "6dc96708dc9778c003639256dbeac30f5c8856577884c768ecb40f88f900aad1",
+        "current": "6dc96708dc9778c003639256dbeac30f5c8856577884c768ecb40f88f900aad1",
+        "untouched": true
+      }
+    },
+    "all_sdu_untouched": true,
+    "sjtu_glb_sha256": "c976360d788dc118cf3d2fe7f6174ab426e67b33393e368e912baf4393238fc0",
+    "sjtu_glb_matches_supplied": true,
+    "sjtu_glb_bytes": 28937560
+  },
+  "standalone_detail": {
+    "suite": "sjtu-standalone-file",
+    "startedAt": "2026-12-17T03:55:34.489Z",
+    "url": "file://SDU_Campuses/SJTU_Minhang_Campus_3D_Viewer.html",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "fileBytes": 39297303,
+    "browser": {
+      "executablePath": "~/Library/Caches/ms-playwright/chromium-1255/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing",
+      "version": "159.0.8154.6"
+    },
+    "steps": [
+      {
+        "name": "opened via file:// with no server",
+        "ok": true,
+        "detail": {
+          "protocol": "file:"
+        }
+      },
+      {
+        "name": "boots to ready from embedded model data; base64 node consumed & removed",
+        "ok": true,
+        "detail": {
+          "ready": true,
+          "embedded": 0
+        }
+      },
+      {
+        "name": "canvas fills 1440×900 viewport",
+        "ok": true,
+        "detail": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 900,
+          "bw": 1440,
+          "bh": 900
+        }
+      },
+      {
+        "name": "title + SJTU-only branding, no SDU wording in visible text",
+        "ok": true,
+        "detail": {
+          "title": "方寸交大 · 上海交通大学闵行校区 3D 微缩沙盘 · A CAMPUS IN MINIATURE"
+        }
+      },
+      {
+        "name": "no horizontal text overflow in top bar / deck / footer at 1440×900",
+        "ok": true,
+        "detail": []
+      },
+      {
+        "name": "9 presets rendered, first active = 方寸全景 · 展台与校园",
+        "ok": true
+      },
+      {
+        "name": "defaults: auto-rotate off, trees on",
+        "ok": true
+      },
+      {
+        "name": "GLB stats: native 1,044,619 tris · 771 nodes / 764 meshes / 69 mats / 0 images",
+        "ok": true,
+        "detail": {
+          "nativeTriangles": 1044619,
+          "removedDupNodes": 58,
+          "removedDupTriangles": 427552,
+          "renderedTriangles": 617065,
+          "treeTriangles": 124108,
+          "staticTriangles": 492957,
+          "treeMeshes": 6,
+          "meshTargets": 986,
+          "hiddenStudioFloor": true,
+          "materials": 69,
+          "nodes": 771,
+          "meshes": 764,
+          "images": 0
+        }
+      },
+      {
+        "name": "duplicate GN Instance children identified & removed (58 nodes, 427,552 tris); rendered 617,065",
+        "ok": true,
+        "detail": {
+          "nativeTriangles": 1044619,
+          "removedDupNodes": 58,
+          "removedDupTriangles": 427552,
+          "renderedTriangles": 617065,
+          "treeTriangles": 124108,
+          "staticTriangles": 492957,
+          "treeMeshes": 6,
+          "meshTargets": 986,
+          "hiddenStudioFloor": true,
+          "materials": 69,
+          "nodes": 771,
+          "meshes": 764,
+          "images": 0
+        }
+      },
+      {
+        "name": "tree layer = 6 merged meshes, 124,108 tris; studio floor hidden & replaced",
+        "ok": true,
+        "detail": {
+          "nativeTriangles": 1044619,
+          "removedDupNodes": 58,
+          "removedDupTriangles": 427552,
+          "renderedTriangles": 617065,
+          "treeTriangles": 124108,
+          "staticTriangles": 492957,
+          "treeMeshes": 6,
+          "meshTargets": 986,
+          "hiddenStudioFloor": true,
+          "materials": 69,
+          "nodes": 771,
+          "meshes": 764,
+          "images": 0
+        }
+      },
+      {
+        "name": "rendered frame triangles match the deduplicated geometry (≈617,067 incl. floor trim)",
+        "ok": true,
+        "detail": {
+          "calls": 993,
+          "triangles": 617067
+        }
+      },
+      {
+        "name": "initial p01 camera position & FOV match presets.json",
+        "ok": true,
+        "detail": {
+          "pos": [
+            7.657,
+            28.309,
+            49.971000000000004
+          ],
+          "fov": 33.2
+        }
+      },
+      {
+        "name": "preset p01 (方寸全景 · 展台与校园) click → active chip, camera at preset position/FOV, target on original ray",
+        "ok": true,
+        "detail": {
+          "active": "p01",
+          "presetId": "p01",
+          "posOk": true,
+          "fovOk": true,
+          "cos": 1.0000000000000002
+        }
+      },
+      {
+        "name": "preset p02 (东大门 · 紫气东来) click → active chip, camera at preset position/FOV, target on original ray",
+        "ok": true,
+        "detail": {
+          "active": "p02",
+          "presetId": "p02",
+          "posOk": true,
+          "fovOk": true,
+          "cos": 1.0000000000000002
+        }
+      },
+      {
+        "name": "preset p03 (新图书馆 · 书山) click → active chip, camera at preset position/FOV, target on original ray",
+        "ok": true,
+        "detail": {
+          "active": "p03",
+          "presetId": "p03",
+          "posOk": true,
+          "fovOk": true,
+          "cos": 1.0000000000000002
+        }
+      },
+      {
+        "name": "preset p04 (霍英东体育中心) click → active chip, camera at preset position/FOV, target on original ray",
+        "ok": true,
+        "detail": {
+          "active": "p04",
+          "presetId": "p04",
+          "posOk": true,
+          "fovOk": true,
+          "cos": 1
+        }
+      },
+      {
+        "name": "preset p05 (思源湖 · 迸发的力量) click → active chip, camera at preset position/FOV, target on original ray",
+        "ok": true,
+        "detail": {
+          "active": "p05",
+          "presetId": "p05",
+          "posOk": true,
+          "fovOk": true,
+          "cos": 0.9999999999999998
+        }
+      },
+      {
+        "name": "preset p06 (包玉刚图书馆) click → active chip, camera at preset position/FOV, target on original ray",
+        "ok": true,
+        "detail": {
+          "active": "p06",
+          "presetId": "p06",
+          "posOk": true,
+          "fovOk": true,
+          "cos": 1
+        }
+      },
+      {
+        "name": "preset p07 (思源门 · 双拱) click → active chip, camera at preset position/FOV, target on original ray",
+        "ok": true,
+        "detail": {
+          "active": "p07",
+          "presetId": "p07",
+          "posOk": true,
+          "fovOk": true,
+          "cos": 1
+        }
+      },
+      {
+        "name": "preset p08 (南大门 · 凯旋门) click → active chip, camera at preset position/FOV, target on original ray",
+        "ok": true,
+        "detail": {
+          "active": "p08",
+          "presetId": "p08",
+          "posOk": true,
+          "fovOk": true,
+          "cos": 1
+        }
+      },
+      {
+        "name": "preset p09 (东区大草坪 · 致远湖) click → active chip, camera at preset position/FOV, target on original ray",
+        "ok": true,
+        "detail": {
+          "active": "p09",
+          "presetId": "p09",
+          "posOk": true,
+          "fovOk": true,
+          "cos": 1
+        }
+      },
+      {
+        "name": "keyboard R resets to p01 (方寸全景), chip highlighted",
+        "ok": true,
+        "detail": {
+          "presetId": "p01",
+          "pos": [
+            7.657000000000003,
+            28.309,
+            49.971000000000004
+          ]
+        }
+      },
+      {
+        "name": "left-drag rotates camera around a stable orbit target; free view clears chip",
+        "ok": true,
+        "detail": {
+          "before": [
+            7.657000000000003,
+            28.309,
+            49.971000000000004
+          ],
+          "after": [
+            -19.064876486166835,
+            38.119655895904366,
+            42.29984106687004
+          ],
+          "targetDrift": 0
+        }
+      },
+      {
+        "name": "wheel up zooms in (camera–target distance shrinks)",
+        "ok": true,
+        "detail": {
+          "dBefore": 56.41488505771151,
+          "dAfter": 43.42942652032686
+        }
+      },
+      {
+        "name": "Shift + left-drag pans the orbit target",
+        "ok": true,
+        "detail": {
+          "targetBefore": [
+            -5.407144897192924,
+            0.17600000649690628,
+            2.8488005018281513
+          ],
+          "targetAfter": [
+            -6.94152194971613,
+            0.8955401609257663,
+            1.6200714888851884
+          ],
+          "moved": 2.0932811470017816
+        }
+      },
+      {
+        "name": "right-drag pans the orbit target",
+        "ok": true,
+        "detail": {
+          "targetBefore": [
+            -6.94152194971613,
+            0.8955401609257663,
+            1.6200714888851884
+          ],
+          "targetAfter": [
+            -8.381707823378228,
+            0.5667342917804089,
+            1.4348566707990762
+          ],
+          "moved": 1.4888093159028013
+        }
+      },
+      {
+        "name": "「重置视角」 button returns to p01",
+        "ok": true,
+        "detail": {
+          "presetId": "p01",
+          "pos": [
+            7.657,
+            28.309,
+            49.971000000000004
+          ]
+        }
+      },
+      {
+        "name": "Space turns auto-rotate on, camera orbits, button aria-pressed=true + toast",
+        "ok": true,
+        "detail": {
+          "moved": 1.967593835935423,
+          "fps": 44.698980304139646,
+          "ui": {
+            "pressed": "true",
+            "toast": true,
+            "text": "自动旋转 · 开启　按 Space 可随时关闭"
+          }
+        }
+      },
+      {
+        "name": "auto-rotate fps sampled (usable headless speed)",
+        "ok": true,
+        "detail": {
+          "fps": 44.698980304139646
+        }
+      },
+      {
+        "name": "second Space stops auto-rotate; damping settles; aria-pressed=false",
+        "ok": true,
+        "detail": {
+          "settleDrift": 9.146041622249204e-05,
+          "pressed": "false"
+        }
+      },
+      {
+        "name": "clicking 树木 hides 6 merged tree meshes (state=false, checkbox unchecked, label 隐藏, toast)",
+        "ok": true,
+        "detail": {
+          "trees": false,
+          "dom": {
+            "checked": false,
+            "state": "隐藏",
+            "toast": "树木已隐藏 · 少画 124K 三角面（5 组树冠 + 树干）"
+          }
+        }
+      },
+      {
+        "name": "hiding trees drops rendered triangles by ≈124K",
+        "ok": true,
+        "detail": {
+          "on": 617067,
+          "off": 492959
+        }
+      },
+      {
+        "name": "clicking 树木 again restores the canopies & trunks",
+        "ok": true,
+        "detail": {
+          "tris": 617067
+        }
+      },
+      {
+        "name": "double-click focuses the clicked surface (target moves, distance shrinks, free-view)",
+        "ok": true,
+        "detail": {
+          "beforeTarget": [
+            -5.407144897192923,
+            0.17600000649690628,
+            2.8488005018281513
+          ],
+          "afterTarget": [
+            2.454420885556937,
+            0.17800000309944508,
+            5.037286273526647
+          ],
+          "beforePos": [
+            7.657,
+            28.309,
+            49.971000000000004
+          ],
+          "afterPos": [
+            4.422788480608178,
+            4.41678378684995,
+            12.13716240240143
+          ],
+          "presetId": null
+        }
+      },
+      {
+        "name": "性能 popover opens with live readouts",
+        "ok": true,
+        "detail": {
+          "hidden": false,
+          "calls": "993",
+          "tris": "617K / 617K",
+          "dpr": "1.00×",
+          "res": "1440 × 900",
+          "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
+          "veg": "6 个树木网格 · 124K 面"
+        }
+      },
+      {
+        "name": "性能 popover closes",
+        "ok": true
+      },
+      {
+        "name": "帮助 dialog opens with mouse/touch/keyboard notes + 非测绘 disclaimer",
+        "ok": true,
+        "detail": {
+          "open": true,
+          "w": 740,
+          "h": 514.75,
+          "right": 1090,
+          "bottom": 707.375,
+          "text": "FIELD NOTES · 观景须知 如何细看这座方寸校园 01 鼠标与触控 左键拖动 绕展台 / 地标旋转 右键拖动 Shift + 左键 平移画面 滚轮 推近 / 拉远镜头 双击 聚焦到画面中的建筑或展台 单指 双指 旋转 · 捏合缩放并平移 02 键盘快捷键 R 回到「方寸全景」 Space 开 / 关自动旋转（默认关） Esc 关闭帮助或浮层 03 关于这座沙盘 《方寸交大》是一座放在胡桃木台座上的微缩立体沙盘：真实校园轮廓、建筑底图、路网与水系打底，手工搭建东大门、新图书馆、包玉刚图书馆、思源湖雕塑、思源门、霍英东体育中心与南大门，并配以图例、地标索引、指北针与比例尺。展台与文字均为真实几何网格。 微缩立体沙盘 · 非测绘。1 unit ≈ 100 m；为观感与性能做了艺术化取舍，不可用于测绘或导航。 所有资源都在本机 · 离线运行 · 不上传任何数据 开始细看"
+        }
+      },
+      {
+        "name": "Escape closes help",
+        "ok": true
+      },
+      {
+        "name": "zero console errors",
+        "ok": true,
+        "detail": []
+      },
+      {
+        "name": "zero uncaught page errors",
+        "ok": true,
+        "detail": []
+      },
+      {
+        "name": "zero console warnings",
+        "ok": true,
+        "detail": []
+      },
+      {
+        "name": "zero failed requests",
+        "ok": true,
+        "detail": []
+      },
+      {
+        "name": "only the local file:// HTML was requested (no network, no assets)",
+        "ok": true,
+        "detail": [
+          "file://SDU_Campuses/SJTU_Minhang_Campus_3D_Viewer.html"
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "id": "p01",
+        "label": "方寸全景 · 展台与校园",
+        "sourceName": "SJTU tour s01_panorama",
+        "active": true,
+        "position": [
+          7.657,
+          28.309,
+          49.971000000000004
+        ],
+        "target": [
+          -5.407144897192923,
+          0.17600000649690628,
+          2.8488005018281513
+        ],
+        "fov": 33.2,
+        "preset": {
+          "position": [
+            7.657,
+            28.309,
+            49.971
+          ],
+          "target": [
+            -5.396,
+            0.2,
+            2.889
+          ],
+          "fov": 33.2
+        },
+        "checks": {
+          "positionMatches": true,
+          "fovMatches": true,
+          "targetOnOriginalRay": true,
+          "targetDist": 56.41488505771154,
+          "rawDist": 56.366758058274016
+        },
+        "render": {
+          "calls": 993,
+          "triangles": 617067
+        },
+        "screenshot": "qa/presets/sjtu_p01.png"
+      },
+      {
+        "id": "p02",
+        "label": "东大门 · 紫气东来",
+        "sourceName": "SJTU tour s02_eastgate",
+        "active": true,
+        "position": [
+          14.532,
+          2.3019999999999996,
+          0.08800000000000108
+        ],
+        "target": [
+          11.221981343936248,
+          0.580711746045754,
+          -0.5492595988684004
+        ],
+        "fov": 25.29,
+        "preset": {
+          "position": [
+            14.532,
+            2.302,
+            0.088
+          ],
+          "target": [
+            11.161,
+            0.549,
+            -0.561
+          ],
+          "fov": 25.29
+        },
+        "checks": {
+          "positionMatches": true,
+          "fovMatches": true,
+          "targetOnOriginalRay": true,
+          "targetDist": 3.784858855101582,
+          "rawDist": 3.8545883048647367
+        },
+        "render": {
+          "calls": 165,
+          "triangles": 207735
+        },
+        "screenshot": "qa/presets/sjtu_p02.png"
+      },
+      {
+        "id": "p03",
+        "label": "新图书馆 · 书山",
+        "sourceName": "SJTU tour s03_library",
+        "active": true,
+        "position": [
+          0.6739999999999995,
+          4.339,
+          3.783999999999999
+        ],
+        "target": [
+          0.27444129398315376,
+          1.2122646543304274,
+          -1.1294412574807566
+        ],
+        "fov": 31.03,
+        "preset": {
+          "position": [
+            0.674,
+            4.339,
+            3.784
+          ],
+          "target": [
+            0.25,
+            1.021,
+            -1.43
+          ],
+          "fov": 31.03
+        },
+        "checks": {
+          "positionMatches": true,
+          "fovMatches": true,
+          "targetOnOriginalRay": true,
+          "targetDist": 5.837638741145888,
+          "rawDist": 6.194731309750246
+        },
+        "render": {
+          "calls": 190,
+          "triangles": 152921
+        },
+        "screenshot": "qa/presets/sjtu_p03.png"
+      },
+      {
+        "id": "p04",
+        "label": "霍英东体育中心",
+        "sourceName": "SJTU tour s04_sports",
+        "active": true,
+        "position": [
+          -10.474,
+          3.0650000000000004,
+          -2.3089999999999993
+        ],
+        "target": [
+          -10.714508872603144,
+          0.792824071986098,
+          -5.8723288230413
+        ],
+        "fov": 26.81,
+        "preset": {
+          "position": [
+            -10.474,
+            3.065,
+            -2.309
+          ],
+          "target": [
+            -10.74,
+            0.552,
+            -6.25
+          ],
+          "fov": 26.81
+        },
+        "checks": {
+          "positionMatches": true,
+          "fovMatches": true,
+          "targetOnOriginalRay": true,
+          "targetDist": 4.23295880759116,
+          "rawDist": 4.681602930621092
+        },
+        "render": {
+          "calls": 81,
+          "triangles": 159286
+        },
+        "screenshot": "qa/presets/sjtu_p04.png"
+      },
+      {
+        "id": "p05",
+        "label": "思源湖 · 迸发的力量",
+        "sourceName": "SJTU tour s06_lake",
+        "active": true,
+        "position": [
+          -7.812,
+          1.0430000000000008,
+          4.309000000000001
+        ],
+        "target": [
+          -8.24392251241432,
+          0.43613404434235165,
+          1.5306609098474757
+        ],
+        "fov": 27.42,
+        "preset": {
+          "position": [
+            -7.812,
+            1.043,
+            4.309
+          ],
+          "target": [
+            -8.249,
+            0.429,
+            1.498
+          ],
+          "fov": 27.42
+        },
+        "checks": {
+          "positionMatches": true,
+          "fovMatches": true,
+          "targetOnOriginalRay": true,
+          "targetDist": 2.876458142357739,
+          "rawDist": 2.9102724958326496
+        },
+        "render": {
+          "calls": 324,
+          "triangles": 216132
+        },
+        "screenshot": "qa/presets/sjtu_p05.png"
+      },
+      {
+        "id": "p06",
+        "label": "包玉刚图书馆",
+        "sourceName": "SJTU tour s07_bao",
+        "active": true,
+        "position": [
+          -6.37,
+          1.84,
+          2.403
+        ],
+        "target": [
+          -7.627925275344292,
+          0.6445050901727956,
+          0.6679949165251324
+        ],
+        "fov": 24.32,
+        "preset": {
+          "position": [
+            -6.37,
+            1.84,
+            2.403
+          ],
+          "target": [
+            -7.72,
+            0.557,
+            0.541
+          ],
+          "fov": 24.32
+        },
+        "checks": {
+          "positionMatches": true,
+          "fovMatches": true,
+          "targetOnOriginalRay": true,
+          "targetDist": 2.4539410582685965,
+          "rawDist": 2.633558998769536
+        },
+        "render": {
+          "calls": 125,
+          "triangles": 146760
+        },
+        "screenshot": "qa/presets/sjtu_p06.png"
+      },
+      {
+        "id": "p07",
+        "label": "思源门 · 双拱",
+        "sourceName": "SJTU tour s08_siyuan_gate",
+        "active": true,
+        "position": [
+          -8.023,
+          0.9850000000000001,
+          6.928000000000001
+        ],
+        "target": [
+          -8.16,
+          0.57,
+          4.661
+        ],
+        "fov": 29.98,
+        "preset": {
+          "position": [
+            -8.023,
+            0.985,
+            6.928
+          ],
+          "target": [
+            -8.16,
+            0.57,
+            4.661
+          ],
+          "fov": 29.98
+        },
+        "checks": {
+          "positionMatches": true,
+          "fovMatches": true,
+          "targetOnOriginalRay": true,
+          "targetDist": 2.3087405657630753,
+          "rawDist": 2.3087405657630744
+        },
+        "render": {
+          "calls": 447,
+          "triangles": 241691
+        },
+        "screenshot": "qa/presets/sjtu_p07.png"
+      },
+      {
+        "id": "p08",
+        "label": "南大门 · 凯旋门",
+        "sourceName": "SJTU tour s09_south_gate",
+        "active": true,
+        "position": [
+          8.416000000000002,
+          2.874,
+          7.848999999999999
+        ],
+        "target": [
+          7.170014871207635,
+          0.7760000228881835,
+          4.814130037236105
+        ],
+        "fov": 26.55,
+        "preset": {
+          "position": [
+            8.416,
+            2.874,
+            7.849
+          ],
+          "target": [
+            6.977,
+            0.451,
+            4.344
+          ],
+          "fov": 26.55
+        },
+        "checks": {
+          "positionMatches": true,
+          "fovMatches": true,
+          "targetOnOriginalRay": true,
+          "targetDist": 3.8941646775681473,
+          "rawDist": 4.497407586599196
+        },
+        "render": {
+          "calls": 97,
+          "triangles": 174785
+        },
+        "screenshot": "qa/presets/sjtu_p08.png"
+      },
+      {
+        "id": "p09",
+        "label": "东区大草坪 · 致远湖",
+        "sourceName": "SJTU tour s10_commons",
+        "active": true,
+        "position": [
+          5.735,
+          4.826,
+          3.578999999999999
+        ],
+        "target": [
+          6.6603584512186,
+          0.17919999361038208,
+          0.29872933886941677
+        ],
+        "fov": 34.22,
+        "preset": {
+          "position": [
+            5.735,
+            4.826,
+            3.579
+          ],
+          "target": [
+            6.66,
+            0.181,
+            0.3
+          ],
+          "fov": 34.22
+        },
+        "checks": {
+          "positionMatches": true,
+          "fovMatches": true,
+          "targetOnOriginalRay": true,
+          "targetDist": 5.762743632411414,
+          "rawDist": 5.760511348830067
+        },
+        "render": {
+          "calls": 68,
+          "triangles": 141769
+        },
+        "screenshot": "qa/presets/sjtu_p09.png"
+      }
+    ],
+    "screenshots": {
+      "qa_sjtu_panorama": "qa/qa_sjtu_panorama.png",
+      "qa_sjtu_eastgate": "qa/qa_sjtu_eastgate.png",
+      "qa_sjtu_library": "qa/qa_sjtu_library.png",
+      "qa_sjtu_lake": "qa/qa_sjtu_lake.png",
+      "qa_sjtu_trees_off": "qa/qa_sjtu_trees_off.png",
+      "qa_sjtu_perf_panel": "qa/qa_sjtu_perf_panel.png",
+      "qa_sjtu_help": "qa/qa_sjtu_help.png"
+    },
+    "consoleErrors": [],
+    "consoleWarnings": [],
+    "consoleInfo": [
+      {
+        "type": "info",
+        "text": "[SJTU 3D] native 1.04M tris · dropped 58 duplicate GN Instance children (−428K tris) · rendering 617K tris · 6 tree meshes (124K tris)"
+      }
+    ],
+    "pageErrors": [],
+    "failedRequests": [],
+    "externalRequests": [],
+    "requests": [
+      "file://SDU_Campuses/SJTU_Minhang_Campus_3D_Viewer.html"
+    ],
+    "passed": true,
+    "initialLoadMs": 4714,
+    "drag": {
+      "before": [
+        7.657000000000003,
+        28.309,
+        49.971000000000004
+      ],
+      "after": [
+        -19.064876486166835,
+        38.119655895904366,
+        42.29984106687004
+      ],
+      "targetDrift": 0
+    },
+    "wheel": {
+      "dBefore": 56.41488505771151,
+      "dAfter": 43.42942652032686
+    },
+    "shiftPan": {
+      "targetBefore": [
+        -5.407144897192924,
+        0.17600000649690628,
+        2.8488005018281513
+      ],
+      "targetAfter": [
+        -6.94152194971613,
+        0.8955401609257663,
+        1.6200714888851884
+      ],
+      "moved": 2.0932811470017816
+    },
+    "rightPan": {
+      "targetBefore": [
+        -6.94152194971613,
+        0.8955401609257663,
+        1.6200714888851884
+      ],
+      "targetAfter": [
+        -8.381707823378228,
+        0.5667342917804089,
+        1.4348566707990762
+      ],
+      "moved": 1.4888093159028013
+    },
+    "autoOn": {
+      "moved": 1.967593835935423,
+      "fps": 44.698980304139646,
+      "ui": {
+        "pressed": "true",
+        "toast": true,
+        "text": "自动旋转 · 开启　按 Space 可随时关闭"
+      }
+    },
+    "autoOff": {
+      "settleDrift": 9.146041622249204e-05,
+      "pressed": "false"
+    },
+    "trees": {
+      "on": {
+        "render": {
+          "calls": 993,
+          "triangles": 617067
+        },
+        "stats": {
+          "nativeTriangles": 1044619,
+          "removedDupNodes": 58,
+          "removedDupTriangles": 427552,
+          "renderedTriangles": 617065,
+          "treeTriangles": 124108,
+          "staticTriangles": 492957,
+          "treeMeshes": 6,
+          "meshTargets": 986,
+          "hiddenStudioFloor": true,
+          "materials": 69,
+          "nodes": 771,
+          "meshes": 764,
+          "images": 0
+        }
+      },
+      "off": {
+        "render": {
+          "calls": 987,
+          "triangles": 492959
+        },
+        "stats": {
+          "nativeTriangles": 1044619,
+          "removedDupNodes": 58,
+          "removedDupTriangles": 427552,
+          "renderedTriangles": 617065,
+          "treeTriangles": 124108,
+          "staticTriangles": 492957,
+          "treeMeshes": 6,
+          "meshTargets": 986,
+          "hiddenStudioFloor": true,
+          "materials": 69,
+          "nodes": 771,
+          "meshes": 764,
+          "images": 0
+        }
+      },
+      "dom": {
+        "checked": false,
+        "state": "隐藏",
+        "toast": "树木已隐藏 · 少画 124K 三角面（5 组树冠 + 树干）"
+      }
+    },
+    "focus": {
+      "beforeTarget": [
+        -5.407144897192923,
+        0.17600000649690628,
+        2.8488005018281513
+      ],
+      "afterTarget": [
+        2.454420885556937,
+        0.17800000309944508,
+        5.037286273526647
+      ],
+      "beforePos": [
+        7.657,
+        28.309,
+        49.971000000000004
+      ],
+      "afterPos": [
+        4.422788480608178,
+        4.41678378684995,
+        12.13716240240143
+      ],
+      "presetId": null
+    },
+    "perfPanel": {
+      "hidden": false,
+      "calls": "993",
+      "tris": "617K / 617K",
+      "dpr": "1.00×",
+      "res": "1440 × 900",
+      "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5, Unspecified Version)",
+      "veg": "6 个树木网格 · 124K 面"
+    },
+    "finishedAt": "2026-12-17T03:56:12.551Z",
+    "failedSteps": [],
+    "summary": {
+      "steps": 43,
+      "passedSteps": 43,
+      "failedSteps": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "consoleWarnings": 0
+    }
+  },
+  "local_detail": {
+    "suite": "sjtu-local-http",
+    "startedAt": "2026-12-17T03:58:31.577Z",
+    "url": "http://127.0.0.1:56041/sjtu/index.html",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "browser": {
+      "executablePath": "~/Library/Caches/ms-playwright/chromium-1255/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing",
+      "version": "159.0.8154.6"
+    },
+    "steps": [
+      {
+        "name": "local HTTP version boots and reaches ready state",
+        "ok": true,
+        "detail": {
+          "ready": true,
+          "presetId": "p01"
+        }
+      },
+      {
+        "name": "GLB loaded over local HTTP only; stats match standalone (1,044,619 native → 617,065 rendered; 58 dup nodes removed)",
+        "ok": true,
+        "detail": {
+          "nativeTriangles": 1044619,
+          "removedDupNodes": 58,
+          "removedDupTriangles": 427552,
+          "renderedTriangles": 617065,
+          "treeTriangles": 124108,
+          "staticTriangles": 492957,
+          "treeMeshes": 6,
+          "meshTargets": 986,
+          "hiddenStudioFloor": true,
+          "materials": 69,
+          "nodes": 771,
+          "meshes": 764,
+          "images": 0
+        }
+      },
+      {
+        "name": "initial camera & FOV at p01",
+        "ok": true,
+        "detail": {
+          "pos": [
+            7.657,
+            28.309,
+            49.971000000000004
+          ],
+          "fov": 33.2
+        }
+      },
+      {
+        "name": "HTTP preset p01 (方寸全景 · 展台与校园) → active chip, camera at preset position/FOV",
+        "ok": true,
+        "detail": {
+          "active": "p01",
+          "presetId": "p01",
+          "posOk": true
+        }
+      },
+      {
+        "name": "HTTP preset p02 (东大门 · 紫气东来) → active chip, camera at preset position/FOV",
+        "ok": true,
+        "detail": {
+          "active": "p02",
+          "presetId": "p02",
+          "posOk": true
+        }
+      },
+      {
+        "name": "HTTP preset p03 (新图书馆 · 书山) → active chip, camera at preset position/FOV",
+        "ok": true,
+        "detail": {
+          "active": "p03",
+          "presetId": "p03",
+          "posOk": true
+        }
+      },
+      {
+        "name": "HTTP preset p04 (霍英东体育中心) → active chip, camera at preset position/FOV",
+        "ok": true,
+        "detail": {
+          "active": "p04",
+          "presetId": "p04",
+          "posOk": true
+        }
+      },
+      {
+        "name": "HTTP preset p05 (思源湖 · 迸发的力量) → active chip, camera at preset position/FOV",
+        "ok": true,
+        "detail": {
+          "active": "p05",
+          "presetId": "p05",
+          "posOk": true
+        }
+      },
+      {
+        "name": "HTTP preset p06 (包玉刚图书馆) → active chip, camera at preset position/FOV",
+        "ok": true,
+        "detail": {
+          "active": "p06",
+          "presetId": "p06",
+          "posOk": true
+        }
+      },
+      {
+        "name": "HTTP preset p07 (思源门 · 双拱) → active chip, camera at preset position/FOV",
+        "ok": true,
+        "detail": {
+          "active": "p07",
+          "presetId": "p07",
+          "posOk": true
+        }
+      },
+      {
+        "name": "HTTP preset p08 (南大门 · 凯旋门) → active chip, camera at preset position/FOV",
+        "ok": true,
+        "detail": {
+          "active": "p08",
+          "presetId": "p08",
+          "posOk": true
+        }
+      },
+      {
+        "name": "HTTP preset p09 (东区大草坪 · 致远湖) → active chip, camera at preset position/FOV",
+        "ok": true,
+        "detail": {
+          "active": "p09",
+          "presetId": "p09",
+          "posOk": true
+        }
+      },
+      {
+        "name": "keyboard R reset returns to p01",
+        "ok": true,
+        "detail": {
+          "presetId": "p01"
+        }
+      },
+      {
+        "name": "left-drag rotates around stable target; clears preset chip",
+        "ok": true,
+        "detail": {
+          "moved": 29.47312452810583
+        }
+      },
+      {
+        "name": "wheel up zooms in",
+        "ok": true,
+        "detail": {
+          "before": 56.41488505771152,
+          "after": 43.429426520326864
+        }
+      },
+      {
+        "name": "Shift + left-drag pans the target",
+        "ok": true,
+        "detail": {
+          "moved": 2.090034414864286
+        }
+      },
+      {
+        "name": "Space turns auto-rotate on and camera moves",
+        "ok": true,
+        "detail": {
+          "moved": 1.9712119726953041,
+          "fps": 44.64908608976177
+        }
+      },
+      {
+        "name": "Space again stops auto-rotate",
+        "ok": true
+      },
+      {
+        "name": "tree toggle hides the 6 merged tree meshes (−124,108 tris) and restores",
+        "ok": true,
+        "detail": {
+          "on": 617067,
+          "off": 492959
+        }
+      },
+      {
+        "name": "zero console errors",
+        "ok": true,
+        "detail": []
+      },
+      {
+        "name": "zero page errors",
+        "ok": true,
+        "detail": []
+      },
+      {
+        "name": "zero console warnings",
+        "ok": true,
+        "detail": []
+      },
+      {
+        "name": "zero failed requests",
+        "ok": true,
+        "detail": []
+      },
+      {
+        "name": "zero external requests; every asset came from the local HTTP server",
+        "ok": true,
+        "detail": {
+          "external": []
+        }
+      },
+      {
+        "name": "local asset set is lean: html, css, app, three, addons, presets.json, GLB",
+        "ok": true,
+        "detail": [
+          "/sjtu/index.html",
+          "/sjtu/styles.css",
+          "/sjtu/app.js",
+          "/sjtu/vendor/three/build/three.module.min.js",
+          "/sjtu/vendor/three/examples/jsm/controls/OrbitControls.js",
+          "/sjtu/vendor/three/examples/jsm/loaders/GLTFLoader.js",
+          "/sjtu/vendor/three/examples/jsm/utils/BufferGeometryUtils.js",
+          "/sjtu/presets.json",
+          "/models/SJTU_Minhang_Campus_Diorama.glb"
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "id": "p01",
+        "label": "方寸全景 · 展台与校园",
+        "active": true,
+        "position": [
+          7.657,
+          28.309,
+          49.971000000000004
+        ],
+        "target": [
+          -5.407144897192923,
+          0.17600000649690628,
+          2.8488005018281513
+        ],
+        "fov": 33.2,
+        "render": {
+          "calls": 993,
+          "triangles": 617067
+        },
+        "posFovOk": true
+      },
+      {
+        "id": "p02",
+        "label": "东大门 · 紫气东来",
+        "active": true,
+        "position": [
+          14.532,
+          2.3019999999999996,
+          0.08800000000000108
+        ],
+        "target": [
+          11.221981343936248,
+          0.580711746045754,
+          -0.5492595988684004
+        ],
+        "fov": 25.29,
+        "render": {
+          "calls": 165,
+          "triangles": 207735
+        },
+        "posFovOk": true
+      },
+      {
+        "id": "p03",
+        "label": "新图书馆 · 书山",
+        "active": true,
+        "position": [
+          0.6739999999999995,
+          4.339,
+          3.783999999999999
+        ],
+        "target": [
+          0.27444129398315376,
+          1.2122646543304274,
+          -1.1294412574807566
+        ],
+        "fov": 31.03,
+        "render": {
+          "calls": 190,
+          "triangles": 152921
+        },
+        "posFovOk": true
+      },
+      {
+        "id": "p04",
+        "label": "霍英东体育中心",
+        "active": true,
+        "position": [
+          -10.474,
+          3.0650000000000004,
+          -2.3089999999999993
+        ],
+        "target": [
+          -10.714508872603144,
+          0.792824071986098,
+          -5.8723288230413
+        ],
+        "fov": 26.81,
+        "render": {
+          "calls": 81,
+          "triangles": 159286
+        },
+        "posFovOk": true
+      },
+      {
+        "id": "p05",
+        "label": "思源湖 · 迸发的力量",
+        "active": true,
+        "position": [
+          -7.812,
+          1.0430000000000008,
+          4.309000000000001
+        ],
+        "target": [
+          -8.24392251241432,
+          0.43613404434235165,
+          1.5306609098474757
+        ],
+        "fov": 27.42,
+        "render": {
+          "calls": 324,
+          "triangles": 216132
+        },
+        "posFovOk": true
+      },
+      {
+        "id": "p06",
+        "label": "包玉刚图书馆",
+        "active": true,
+        "position": [
+          -6.37,
+          1.84,
+          2.403
+        ],
+        "target": [
+          -7.627925275344292,
+          0.6445050901727956,
+          0.6679949165251324
+        ],
+        "fov": 24.32,
+        "render": {
+          "calls": 125,
+          "triangles": 146760
+        },
+        "posFovOk": true
+      },
+      {
+        "id": "p07",
+        "label": "思源门 · 双拱",
+        "active": true,
+        "position": [
+          -8.023,
+          0.9850000000000001,
+          6.928000000000001
+        ],
+        "target": [
+          -8.16,
+          0.57,
+          4.661
+        ],
+        "fov": 29.98,
+        "render": {
+          "calls": 447,
+          "triangles": 241691
+        },
+        "posFovOk": true
+      },
+      {
+        "id": "p08",
+        "label": "南大门 · 凯旋门",
+        "active": true,
+        "position": [
+          8.416000000000002,
+          2.874,
+          7.848999999999999
+        ],
+        "target": [
+          7.170014871207635,
+          0.7760000228881835,
+          4.814130037236105
+        ],
+        "fov": 26.55,
+        "render": {
+          "calls": 97,
+          "triangles": 174785
+        },
+        "posFovOk": true
+      },
+      {
+        "id": "p09",
+        "label": "东区大草坪 · 致远湖",
+        "active": true,
+        "position": [
+          5.735,
+          4.826,
+          3.578999999999999
+        ],
+        "target": [
+          6.6603584512186,
+          0.17919999361038208,
+          0.29872933886941677
+        ],
+        "fov": 34.22,
+        "render": {
+          "calls": 68,
+          "triangles": 141769
+        },
+        "posFovOk": true
+      }
+    ],
+    "consoleErrors": [],
+    "consoleWarnings": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "externalRequests": [],
+    "requests": [
+      "/sjtu/index.html",
+      "/sjtu/styles.css",
+      "/sjtu/app.js",
+      "/sjtu/vendor/three/build/three.module.min.js",
+      "/sjtu/vendor/three/examples/jsm/controls/OrbitControls.js",
+      "/sjtu/vendor/three/examples/jsm/loaders/GLTFLoader.js",
+      "/sjtu/vendor/three/examples/jsm/utils/BufferGeometryUtils.js",
+      "/sjtu/presets.json",
+      "/models/SJTU_Minhang_Campus_Diorama.glb"
+    ],
+    "screenshots": {
+      "qa_sjtu_local_panorama": "qa/qa_sjtu_local_panorama.png"
+    },
+    "passed": true,
+    "initialLoadMs": 4646,
+    "finishedAt": "2026-12-17T03:58:58.557Z",
+    "failedSteps": [],
+    "summary": {
+      "steps": 25,
+      "passedSteps": 25,
+      "failedSteps": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0,
+      "consoleWarnings": 0
+    }
+  },
+  "known_limitations": [
+    "沙盘为微缩艺术模型、非测绘：1 unit ≈ 100 m（展台 30 × 20 单位）；真实校园里大量建筑被概括为彩色体块，不能用于测绘、导航或实际尺寸判断。",
+    "GLB 无贴图，全部为 PBR 因子 + KHR_materials_clearcoat；纸面与浅色材质在无阴影贴图的实时灯光下较 Blender 离线渲染更明亮、对比更软。",
+    "模型未包含 Blender 灯光与相机，也未导出几何节点生成的实例位置矩阵：58 个 GN Instance 子节点全部是父网格重复，已安全移除；没有可用的独立树实例来创建 InstancedMesh，树木原生已合并为 6 个网格。",
+    "自动旋转默认关闭；双击聚焦使用朴素 raycast（约 50 万静态三角面，无 BVH），偶发点击有百毫秒级延迟但不影响拖动。",
+    "QA 仅在 macOS arm64 headless Chromium（Metal ANGLE，1440×900）执行；移动端布局与触屏手势已实现但未做真机回归。"
+  ]
+}

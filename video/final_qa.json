@@ -1,0 +1,10 @@
+{
+  "file": "SJTU_Minhang_Campus_Tour_1080p.mp4",
+  "sha256": "a86c1615f883ee34311080ccdfceb2662ce1a7b0c654c189b22a0e585141fbce",
+  "duration_seconds": 58.75,
+  "video": {"codec": "h264", "profile": "High", "size": "1920x1080", "fps": "24/1", "frames": 1410, "pix_fmt": "yuv420p", "color_range": "tv", "color": "bt709", "bit_rate_bps": 18374336},
+  "audio": {"codec": "aac", "profile": "LC", "sample_rate": 48000, "channels": 2, "bit_rate_bps": 263743, "integrated_lufs": -15.0, "lra_lu": 4.1, "true_peak_dbfs": -2.6},
+  "decode_check": "pass (0 errors)",
+  "source_master_audio": {"file": "audio/score.wav", "format": "pcm_s24le", "sample_rate": 48000, "channels": 2, "samples": 2820000, "integrated_lufs": -15.0, "true_peak_dbtp": -2.4},
+  "subagents": {"composer": "original procedural score", "motion-graphics": "blueprint intro + end card frames", "post-composite": "grade, HUD, subtitles, dissolves, composited frames"}
+}

@@ -1,0 +1,412 @@
+{
+  "campuses": {
+    "sjtu": [
+      {
+        "id": "p01",
+        "label": "方寸全景 · 展台与校园",
+        "source_camera": "SJTU tour s01_panorama",
+        "screenshot": "qa/presets/sjtu_p01.png",
+        "camera": {
+          "position": [
+            7.657,
+            28.309,
+            49.971000000000004
+          ],
+          "target": [
+            -5.407144897192923,
+            0.17600000649690628,
+            2.8488005018281513
+          ],
+          "fov": 33.2
+        },
+        "preset": {
+          "position": [
+            7.657,
+            28.309,
+            49.971
+          ],
+          "target": [
+            -5.396,
+            0.2,
+            2.889
+          ],
+          "fov": 33.2
+        },
+        "checks": {
+          "positionMatches": true,
+          "fovMatches": true,
+          "targetOnOriginalRay": true,
+          "targetDist": 56.41488505771154,
+          "rawDist": 56.366758058274016
+        },
+        "active_chip": true,
+        "rendered_calls": 993,
+        "rendered_triangles": 617067,
+        "landmark_alignment": "aligned",
+        "visual_review_note": "方寸全景：整座胡桃木台座、象牙卡纸题面与黄铜包边、校园模型、标题题签、图例与地标索引完整入画；主体位于观景台右侧，主视觉完整。"
+      },
+      {
+        "id": "p02",
+        "label": "东大门 · 紫气东来",
+        "source_camera": "SJTU tour s02_eastgate",
+        "screenshot": "qa/presets/sjtu_p02.png",
+        "camera": {
+          "position": [
+            14.532,
+            2.3019999999999996,
+            0.08800000000000108
+          ],
+          "target": [
+            11.221981343936248,
+            0.580711746045754,
+            -0.5492595988684004
+          ],
+          "fov": 25.29
+        },
+        "preset": {
+          "position": [
+            14.532,
+            2.302,
+            0.088
+          ],
+          "target": [
+            11.161,
+            0.549,
+            -0.561
+          ],
+          "fov": 25.29
+        },
+        "checks": {
+          "positionMatches": true,
+          "fovMatches": true,
+          "targetOnOriginalRay": true,
+          "targetDist": 3.784858855101582,
+          "rawDist": 3.8545883048647367
+        },
+        "active_chip": true,
+        "rendered_calls": 165,
+        "rendered_triangles": 207735,
+        "landmark_alignment": "aligned",
+        "visual_review_note": "东大门居中：重檐青瓦、金色脊饰与檐口线、朱红墙身、石狮与 01 珐琅编号牌清晰，周边校园作背景。"
+      },
+      {
+        "id": "p03",
+        "label": "新图书馆 · 书山",
+        "source_camera": "SJTU tour s03_library",
+        "screenshot": "qa/presets/sjtu_p03.png",
+        "camera": {
+          "position": [
+            0.6739999999999995,
+            4.339,
+            3.783999999999999
+          ],
+          "target": [
+            0.27444129398315376,
+            1.2122646543304274,
+            -1.1294412574807566
+          ],
+          "fov": 31.03
+        },
+        "preset": {
+          "position": [
+            0.674,
+            4.339,
+            3.784
+          ],
+          "target": [
+            0.25,
+            1.021,
+            -1.43
+          ],
+          "fov": 31.03
+        },
+        "checks": {
+          "positionMatches": true,
+          "fovMatches": true,
+          "targetOnOriginalRay": true,
+          "targetDist": 5.837638741145888,
+          "rawDist": 6.194731309750246
+        },
+        "active_chip": true,
+        "rendered_calls": 190,
+        "rendered_triangles": 152921,
+        "landmark_alignment": "aligned",
+        "visual_review_note": "新图书馆居中：白色退台「书山」、红色竖鳍、玻璃中庭塔、入口雨棚与 02 编号牌清晰。"
+      },
+      {
+        "id": "p04",
+        "label": "霍英东体育中心",
+        "source_camera": "SJTU tour s04_sports",
+        "screenshot": "qa/presets/sjtu_p04.png",
+        "camera": {
+          "position": [
+            -10.474,
+            3.0650000000000004,
+            -2.3089999999999993
+          ],
+          "target": [
+            -10.714508872603144,
+            0.792824071986098,
+            -5.8723288230413
+          ],
+          "fov": 26.81
+        },
+        "preset": {
+          "position": [
+            -10.474,
+            3.065,
+            -2.309
+          ],
+          "target": [
+            -10.74,
+            0.552,
+            -6.25
+          ],
+          "fov": 26.81
+        },
+        "checks": {
+          "positionMatches": true,
+          "fovMatches": true,
+          "targetOnOriginalRay": true,
+          "targetDist": 4.23295880759116,
+          "rawDist": 4.681602930621092
+        },
+        "active_chip": true,
+        "rendered_calls": 81,
+        "rendered_triangles": 159286,
+        "landmark_alignment": "aligned",
+        "visual_review_note": "霍英东体育中心居中：白色充气膜穹顶、放射膜缝、环形檐口、入口雨棚与 06 编号牌突出。"
+      },
+      {
+        "id": "p05",
+        "label": "思源湖 · 迸发的力量",
+        "source_camera": "SJTU tour s06_lake",
+        "screenshot": "qa/presets/sjtu_p05.png",
+        "camera": {
+          "position": [
+            -7.812,
+            1.0430000000000008,
+            4.309000000000001
+          ],
+          "target": [
+            -8.24392251241432,
+            0.43613404434235165,
+            1.5306609098474757
+          ],
+          "fov": 27.42
+        },
+        "preset": {
+          "position": [
+            -7.812,
+            1.043,
+            4.309
+          ],
+          "target": [
+            -8.249,
+            0.429,
+            1.498
+          ],
+          "fov": 27.42
+        },
+        "checks": {
+          "positionMatches": true,
+          "fovMatches": true,
+          "targetOnOriginalRay": true,
+          "targetDist": 2.876458142357739,
+          "rawDist": 2.9102724958326496
+        },
+        "active_chip": true,
+        "rendered_calls": 324,
+        "rendered_triangles": 216132,
+        "landmark_alignment": "aligned",
+        "visual_review_note": "思源湖居中：湖心白色风帆雕塑《迸发的力量》、04 编号牌、『思源湖』水名与北岸包玉刚图书馆同框。"
+      },
+      {
+        "id": "p06",
+        "label": "包玉刚图书馆",
+        "source_camera": "SJTU tour s07_bao",
+        "screenshot": "qa/presets/sjtu_p06.png",
+        "camera": {
+          "position": [
+            -6.37,
+            1.84,
+            2.403
+          ],
+          "target": [
+            -7.627925275344292,
+            0.6445050901727956,
+            0.6679949165251324
+          ],
+          "fov": 24.32
+        },
+        "preset": {
+          "position": [
+            -6.37,
+            1.84,
+            2.403
+          ],
+          "target": [
+            -7.72,
+            0.557,
+            0.541
+          ],
+          "fov": 24.32
+        },
+        "checks": {
+          "positionMatches": true,
+          "fovMatches": true,
+          "targetOnOriginalRay": true,
+          "targetDist": 2.4539410582685965,
+          "rawDist": 2.633558998769536
+        },
+        "active_chip": true,
+        "rendered_calls": 125,
+        "rendered_triangles": 146760,
+        "landmark_alignment": "aligned",
+        "visual_review_note": "包玉刚图书馆居中：红砖退台立面、象牙露台边线、玻璃楼梯间与 03 编号牌清晰。"
+      },
+      {
+        "id": "p07",
+        "label": "思源门 · 双拱",
+        "source_camera": "SJTU tour s08_siyuan_gate",
+        "screenshot": "qa/presets/sjtu_p07.png",
+        "camera": {
+          "position": [
+            -8.023,
+            0.9850000000000001,
+            6.928000000000001
+          ],
+          "target": [
+            -8.16,
+            0.57,
+            4.661
+          ],
+          "fov": 29.98
+        },
+        "preset": {
+          "position": [
+            -8.023,
+            0.985,
+            6.928
+          ],
+          "target": [
+            -8.16,
+            0.57,
+            4.661
+          ],
+          "fov": 29.98
+        },
+        "checks": {
+          "positionMatches": true,
+          "fovMatches": true,
+          "targetOnOriginalRay": true,
+          "targetDist": 2.3087405657630753,
+          "rawDist": 2.3087405657630744
+        },
+        "active_chip": true,
+        "rendered_calls": 447,
+        "rendered_triangles": 241691,
+        "landmark_alignment": "aligned",
+        "visual_review_note": "思源门居中：双道白色弧拱、斜拉索、拱顶 SJTU 徽章与『思源门』校名碑同框。"
+      },
+      {
+        "id": "p08",
+        "label": "南大门 · 凯旋门",
+        "source_camera": "SJTU tour s09_south_gate",
+        "screenshot": "qa/presets/sjtu_p08.png",
+        "camera": {
+          "position": [
+            8.416000000000002,
+            2.874,
+            7.848999999999999
+          ],
+          "target": [
+            7.170014871207635,
+            0.7760000228881835,
+            4.814130037236105
+          ],
+          "fov": 26.55
+        },
+        "preset": {
+          "position": [
+            8.416,
+            2.874,
+            7.849
+          ],
+          "target": [
+            6.977,
+            0.451,
+            4.344
+          ],
+          "fov": 26.55
+        },
+        "checks": {
+          "positionMatches": true,
+          "fovMatches": true,
+          "targetOnOriginalRay": true,
+          "targetDist": 3.8941646775681473,
+          "rawDist": 4.497407586599196
+        },
+        "active_chip": true,
+        "rendered_calls": 97,
+        "rendered_triangles": 174785,
+        "landmark_alignment": "aligned",
+        "visual_review_note": "南大门·凯旋门居中：石构拱门、拱券线脚、『凯旋门』牌匾与两侧柱廊可见。"
+      },
+      {
+        "id": "p09",
+        "label": "东区大草坪 · 致远湖",
+        "source_camera": "SJTU tour s10_commons",
+        "screenshot": "qa/presets/sjtu_p09.png",
+        "camera": {
+          "position": [
+            5.735,
+            4.826,
+            3.578999999999999
+          ],
+          "target": [
+            6.6603584512186,
+            0.17919999361038208,
+            0.29872933886941677
+          ],
+          "fov": 34.22
+        },
+        "preset": {
+          "position": [
+            5.735,
+            4.826,
+            3.579
+          ],
+          "target": [
+            6.66,
+            0.181,
+            0.3
+          ],
+          "fov": 34.22
+        },
+        "checks": {
+          "positionMatches": true,
+          "fovMatches": true,
+          "targetOnOriginalRay": true,
+          "targetDist": 5.762743632411414,
+          "rawDist": 5.760511348830067
+        },
+        "active_chip": true,
+        "rendered_calls": 68,
+        "rendered_triangles": 141769,
+        "landmark_alignment": "aligned",
+        "visual_review_note": "东区大草坪与致远湖：高处俯瞰湖面、栈道、环湖树阵与『致远湖』水名。"
+      }
+    ]
+  },
+  "reviewed_screenshots": "qa/presets/sjtu_pXX.png (1440×900)",
+  "summary": {
+    "sjtu": {
+      "count": 9,
+      "aligned": 9,
+      "camera_position_and_fov_match_presets_json": true,
+      "orbit_target_on_original_ray": true,
+      "all_active_chip_ok": true
+    }
+  }
+}

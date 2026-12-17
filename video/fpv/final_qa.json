@@ -1,0 +1,10 @@
+{
+  "file": "SJTU_Minhang_Campus_FPV_1080p.mp4",
+  "sha256": "5239e429bda6d7bf2975a6cd36535eb76277c81f2ea19344cff1bc2ef890a5fc",
+  "duration_seconds": 22.5,
+  "video": {"codec": "h264", "profile": "High", "size": "1920x1080", "aspect": "16:9 full-frame", "fps": "24/1", "frames": 540, "pix_fmt": "yuv420p", "color_range": "tv", "color": "bt709", "bit_rate_bps": 15167105, "motion_blur_shutter": 0.17},
+  "audio": {"codec": "aac", "profile": "LC", "sample_rate": 48000, "channels": 2, "bit_rate_bps": 258238, "integrated_lufs": -13.8, "lra_lu": 2.7, "true_peak_dbfs": -2.6, "source": "original procedural score 36.25–58.75 s excerpt (S08–END), 12 ms fade-in"},
+  "decode_check": "pass (0 errors); ffprobe count_frames 540",
+  "route_clearance": {"s00_xuanhuai": {"hits": 0, "min_building": 0.428}, "s01_arch_lake": {"hits": 0, "min_building": 0.075, "min_tree": 0.328, "min_landmark_badge": 0.094}, "s02_dorm_canyon": {"hits": 0, "min_building": 0.066}, "s03_tower_spiral": {"hits": 0, "min_landmark": 1.235}},
+  "subagents": {"motion-graphics": "FPV end card 90 frames", "post-composite": "FPV grade/HUD/subtitles/compositor"}
+}

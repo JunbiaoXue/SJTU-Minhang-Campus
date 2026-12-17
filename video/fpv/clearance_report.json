@@ -1,0 +1,30 @@
+{
+  "s00_xuanhuai": {
+    "min_bld": 0.428,
+    "min_tree": 9.0,
+    "min_box": 1.149,
+    "hits": [],
+    "nhits": 0
+  },
+  "s01_arch_lake": {
+    "min_bld": 0.075,
+    "min_tree": 0.328,
+    "min_box": 0.094,
+    "hits": [],
+    "nhits": 0
+  },
+  "s02_dorm_canyon": {
+    "min_bld": 0.066,
+    "min_tree": 9.0,
+    "min_box": 2.125,
+    "hits": [],
+    "nhits": 0
+  },
+  "s03_tower_spiral": {
+    "min_bld": 9.0,
+    "min_tree": 9.0,
+    "min_box": 1.235,
+    "hits": [],
+    "nhits": 0
+  }
+}

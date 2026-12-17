@@ -1,0 +1,16 @@
+{
+  "generated_at": "2026-12-17T05:54:48+00:00",
+  "file": "SJTU_Minhang_Campus_3D_Viewer.html",
+  "bytes": 39301608,
+  "sha256": "911088be5b9c0e89378bf8df64443e8ca8ae3d4c73961bd1615e4d84f0ca3ec5",
+  "parts": {
+    "bundle_bytes": 652186,
+    "styles_bytes": 46441,
+    "sjtu_glb_bytes": 28937560,
+    "sjtu_glb_sha256": "c976360d788dc118cf3d2fe7f6174ab426e67b33393e368e912baf4393238fc0",
+    "presets_sha256": "9088d0ff5d74ff449262ee0a488179801f4cc92d24e6467d298be9bd078853bc"
+  },
+  "app_sha256": "ff4d84560f90f2f991f27f070cf41c341b7e12dec20fcfb4aacdce6f677de927",
+  "styles_sha256": "287cf3459774f50011d93a3e8b2b4b3864b3b59b8b9db6e56fb6cfd7e7148643",
+  "index_sha256": "5b2a6f78e03a17374a7fdf7617a6cf2563c6844028e80ddf47394bc5ab98ceab"
+}

@@ -1,0 +1,410 @@
+{
+  "qa_sjtu_panorama.png": {
+    "file": "qa_sjtu_panorama.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 50.43,
+    "dark_pixel_fraction_luma_lt_10": 0.0336,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 76.45,
+    "center_luma_stddev": 85.43,
+    "center_rgb_means": [
+      83.18,
+      75.02,
+      66.35
+    ],
+    "center_chroma_mean_range": 16.83,
+    "center_unique_quantized_colors": 1052,
+    "description": "方寸全景主视觉（standalone file://，1440×900，完整 UI）",
+    "non_black_verdict": true
+  },
+  "qa_sjtu_eastgate.png": {
+    "file": "qa_sjtu_eastgate.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 128.63,
+    "dark_pixel_fraction_luma_lt_10": 0.0002,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 158.61,
+    "center_luma_stddev": 62.96,
+    "center_rgb_means": [
+      165.49,
+      158.92,
+      139.32
+    ],
+    "center_chroma_mean_range": 26.17,
+    "center_unique_quantized_colors": 1896,
+    "description": "东大门 · 紫气东来（preset p02）",
+    "non_black_verdict": true
+  },
+  "qa_sjtu_library.png": {
+    "file": "qa_sjtu_library.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 147.47,
+    "dark_pixel_fraction_luma_lt_10": 0.008,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 188.04,
+    "center_luma_stddev": 43.74,
+    "center_rgb_means": [
+      196.32,
+      188.83,
+      162.48
+    ],
+    "center_chroma_mean_range": 33.84,
+    "center_unique_quantized_colors": 1752,
+    "description": "新图书馆 · 书山（preset p03）",
+    "non_black_verdict": true
+  },
+  "qa_sjtu_lake.png": {
+    "file": "qa_sjtu_lake.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 125.37,
+    "dark_pixel_fraction_luma_lt_10": 0.015,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 163.14,
+    "center_luma_stddev": 48.58,
+    "center_rgb_means": [
+      191.63,
+      155.12,
+      129.91
+    ],
+    "center_chroma_mean_range": 61.72,
+    "center_unique_quantized_colors": 1776,
+    "description": "思源湖 · 迸发的力量（preset p05）",
+    "non_black_verdict": true
+  },
+  "qa_sjtu_trees_off.png": {
+    "file": "qa_sjtu_trees_off.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 50.82,
+    "dark_pixel_fraction_luma_lt_10": 0.0336,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 77.21,
+    "center_luma_stddev": 86.12,
+    "center_rgb_means": [
+      83.99,
+      75.74,
+      67.16
+    ],
+    "center_chroma_mean_range": 16.83,
+    "center_unique_quantized_colors": 972,
+    "description": "关闭「树木」后的方寸全景（少画 124,108 三角面）",
+    "non_black_verdict": true
+  },
+  "qa_sjtu_perf_panel.png": {
+    "file": "qa_sjtu_perf_panel.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 50.03,
+    "dark_pixel_fraction_luma_lt_10": 0.0342,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 75.46,
+    "center_luma_stddev": 84.48,
+    "center_rgb_means": [
+      82.22,
+      74.03,
+      65.22
+    ],
+    "center_chroma_mean_range": 17.0,
+    "center_unique_quantized_colors": 1082,
+    "description": "性能浮层（帧率、绘制调用、三角面、像素比、GPU）",
+    "non_black_verdict": true
+  },
+  "qa_sjtu_help.png": {
+    "file": "qa_sjtu_help.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 15.08,
+    "dark_pixel_fraction_luma_lt_10": 0.5408,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 19.72,
+    "center_luma_stddev": 19.98,
+    "center_rgb_means": [
+      22.58,
+      19.12,
+      16.25
+    ],
+    "center_chroma_mean_range": 6.33,
+    "center_unique_quantized_colors": 140,
+    "description": "帮助对话框（操作、快捷键、非测绘声明）",
+    "non_black_verdict": true
+  },
+  "qa_sjtu_local_panorama.png": {
+    "file": "qa_sjtu_local_panorama.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 50.43,
+    "dark_pixel_fraction_luma_lt_10": 0.0336,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 76.45,
+    "center_luma_stddev": 85.43,
+    "center_rgb_means": [
+      83.18,
+      75.02,
+      66.35
+    ],
+    "center_chroma_mean_range": 16.83,
+    "center_unique_quantized_colors": 1052,
+    "description": "本地 HTTP 版（sjtu/index.html）主视觉",
+    "non_black_verdict": true
+  },
+  "qa/presets/sjtu_p01.png": {
+    "file": "sjtu_p01.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 50.43,
+    "dark_pixel_fraction_luma_lt_10": 0.0336,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 76.45,
+    "center_luma_stddev": 85.43,
+    "center_rgb_means": [
+      83.18,
+      75.02,
+      66.35
+    ],
+    "center_chroma_mean_range": 16.83,
+    "center_unique_quantized_colors": 1052,
+    "description": "sjtu · p01 · 方寸全景 · 展台与校园",
+    "non_black_verdict": true
+  },
+  "qa/presets/sjtu_p02.png": {
+    "file": "sjtu_p02.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 128.63,
+    "dark_pixel_fraction_luma_lt_10": 0.0002,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 158.61,
+    "center_luma_stddev": 62.96,
+    "center_rgb_means": [
+      165.49,
+      158.92,
+      139.32
+    ],
+    "center_chroma_mean_range": 26.17,
+    "center_unique_quantized_colors": 1896,
+    "description": "sjtu · p02 · 东大门 · 紫气东来",
+    "non_black_verdict": true
+  },
+  "qa/presets/sjtu_p03.png": {
+    "file": "sjtu_p03.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 147.47,
+    "dark_pixel_fraction_luma_lt_10": 0.008,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 188.04,
+    "center_luma_stddev": 43.74,
+    "center_rgb_means": [
+      196.32,
+      188.83,
+      162.48
+    ],
+    "center_chroma_mean_range": 33.84,
+    "center_unique_quantized_colors": 1752,
+    "description": "sjtu · p03 · 新图书馆 · 书山",
+    "non_black_verdict": true
+  },
+  "qa/presets/sjtu_p04.png": {
+    "file": "sjtu_p04.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 162.23,
+    "dark_pixel_fraction_luma_lt_10": 0.0166,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 213.46,
+    "center_luma_stddev": 31.29,
+    "center_rgb_means": [
+      222.47,
+      212.69,
+      194.53
+    ],
+    "center_chroma_mean_range": 27.93,
+    "center_unique_quantized_colors": 887,
+    "description": "sjtu · p04 · 霍英东体育中心",
+    "non_black_verdict": true
+  },
+  "qa/presets/sjtu_p05.png": {
+    "file": "sjtu_p05.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 125.37,
+    "dark_pixel_fraction_luma_lt_10": 0.015,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 163.14,
+    "center_luma_stddev": 48.58,
+    "center_rgb_means": [
+      191.63,
+      155.12,
+      129.91
+    ],
+    "center_chroma_mean_range": 61.72,
+    "center_unique_quantized_colors": 1776,
+    "description": "sjtu · p05 · 思源湖 · 迸发的力量",
+    "non_black_verdict": true
+  },
+  "qa/presets/sjtu_p06.png": {
+    "file": "sjtu_p06.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 130.79,
+    "dark_pixel_fraction_luma_lt_10": 0.0,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 159.36,
+    "center_luma_stddev": 52.62,
+    "center_rgb_means": [
+      190.54,
+      150.69,
+      122.62
+    ],
+    "center_chroma_mean_range": 67.92,
+    "center_unique_quantized_colors": 1692,
+    "description": "sjtu · p06 · 包玉刚图书馆",
+    "non_black_verdict": true
+  },
+  "qa/presets/sjtu_p07.png": {
+    "file": "sjtu_p07.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 126.69,
+    "dark_pixel_fraction_luma_lt_10": 0.0186,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 164.5,
+    "center_luma_stddev": 55.82,
+    "center_rgb_means": [
+      192.32,
+      157.47,
+      127.9
+    ],
+    "center_chroma_mean_range": 64.42,
+    "center_unique_quantized_colors": 2057,
+    "description": "sjtu · p07 · 思源门 · 双拱",
+    "non_black_verdict": true
+  },
+  "qa/presets/sjtu_p08.png": {
+    "file": "sjtu_p08.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 150.67,
+    "dark_pixel_fraction_luma_lt_10": 0.0,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 186.79,
+    "center_luma_stddev": 35.69,
+    "center_rgb_means": [
+      205.48,
+      183.56,
+      154.5
+    ],
+    "center_chroma_mean_range": 50.98,
+    "center_unique_quantized_colors": 1421,
+    "description": "sjtu · p08 · 南大门 · 凯旋门",
+    "non_black_verdict": true
+  },
+  "qa/presets/sjtu_p09.png": {
+    "file": "sjtu_p09.png",
+    "width": 1440,
+    "height": 900,
+    "mean_luma_0_255": 153.94,
+    "dark_pixel_fraction_luma_lt_10": 0.0,
+    "center_box_xyxy": [
+      432,
+      117,
+      1418,
+      832
+    ],
+    "center_mean_luma": 197.89,
+    "center_luma_stddev": 26.45,
+    "center_rgb_means": [
+      193.09,
+      204.87,
+      175.22
+    ],
+    "center_chroma_mean_range": 29.65,
+    "center_unique_quantized_colors": 940,
+    "description": "sjtu · p09 · 东区大草坪 · 致远湖",
+    "non_black_verdict": true
+  }
+}

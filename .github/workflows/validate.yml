@@ -1,0 +1,78 @@
+name: Campus checks and Pages
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  scenes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: python -m pip install bpy==5.2.0
+      - run: |
+          python - <<'PY'
+          import bpy
+          from pathlib import Path
+          scenes = sorted(Path.cwd().glob("*.blend"))
+          assert scenes
+          for scene in scenes:
+              bpy.ops.wm.open_mainfile(filepath=str(scene), load_ui=False, use_scripts=False)
+              print(scene.name, len(bpy.data.objects), "objects")
+              assert bpy.context.scene.camera and len(bpy.data.objects) > 50
+              assert not any(font.packed_file for font in bpy.data.fonts)
+              if Path("Common/walkthrough.py").exists():
+                  embedded = bpy.data.texts["sdu_walkthrough.py"].as_string()
+                  assert embedded.strip() == Path("Common/walkthrough.py").read_text().strip()
+          PY
+          if test -f Common/test_walkthrough.py; then python Common/test_walkthrough.py; fi
+
+  viewer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save esbuild@0.28.2 playwright-core@1.66.0
+      - run: python3 3D_Viewer/make_standalone.py
+      - name: Test the published site and offline package
+        run: |
+          mkdir site
+          cp -R 3D_Viewer/{app.js,index.html,styles.css,presets.json,models,vendor} LICENSE LICENSES site/
+          python3 -m http.server --bind 127.0.0.1 --directory site 8173 &
+          server=$!
+          trap 'kill "$server"' EXIT
+          CHROME="$(command -v google-chrome)" node 3D_Viewer/qa/smoke.cjs
+      - uses: actions/upload-pages-artifact@v3
+        if: github.ref == 'refs/heads/main'
+        with:
+          path: site
+
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: viewer
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - name: Publish viewer
+        id: publish
+        uses: actions/deploy-pages@v4
